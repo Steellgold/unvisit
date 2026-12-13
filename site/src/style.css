@@ -100,7 +100,7 @@ footer { border-top: 1px solid var(--border); background: var(--tint); padding-t
 .columns nav .label { margin-top: 0; }
 .language { width: 210px; }
 .language summary { justify-content: space-between; width: 100%; padding-block: 11px; }
-.wordmark { margin-top: 48px; color: #a9e6c3; font-size: clamp(56px, 17.5vw, 180px); font-weight: 500; letter-spacing: -0.04em; line-height: 1; text-align: center; padding-bottom: 24px; }
+.wordmark { margin-top: 48px; color: #a9e6c3; font-size: clamp(56px, 17.5vw, 180px); font-weight: 500; letter-spacing: -0.04em; line-height: 1; text-align: center; height: 0.6em; overflow: hidden; user-select: none; }
 
 @media (max-width: 720px) {
   .hero { padding-block: 48px 40px; }

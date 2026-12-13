@@ -4,105 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Unvisit: forget one site</title>
-  <meta name="description" content="Unvisit wipes the cookies, cache, storage and history of the site you are on, and leaves everything else alone.">
-  <script>
-    const wanted = localStorage.getItem('lang') || (navigator.language.startsWith('fr') ? 'fr' : 'en');
-    if (wanted !== 'en') location.replace({"en":"index.html","fr":"fr.html"}[wanted] + location.hash);
-  </script>
-  <link rel="icon" href="icon.png">
+  <meta name="description" content="Unvisit wipes the cookies, cache, storage and history of one site.">
+  <link rel="icon" href="/icon.png">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500&display=swap">
-  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header><div class="wrap">
-    <a class="brand" href="index.html"><img src="icon.png" alt="">Unvisit</a>
-    <details class="menu">
-      <summary class="button "><span class="browser"><img src="chrome.png" alt=""></span>Get extension<svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
-      <div class="items">
-        <a href="#"><img src="chrome.png" alt="">Chrome</a>
-        <a href="#"><img src="firefox.png" alt="">Firefox</a>
-      </div>
-    </details>
-  </div></header>
-  <main>
-    <section class="hero wrap">
-      <p class="tagline">No tracking. No account. Free forever.</p>
-      <h1>Forget one site. Keep the rest.</h1>
-      <p class="lead">Unvisit wipes the cookies, cache, storage and history of the site you are on, and leaves everything else alone.</p>
-      <div class="actions"><a class="button" href="#how">Learn more</a><details class="menu">
-      <summary class="button primary"><span class="browser"><img src="chrome.png" alt=""></span>Get extension<svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
-      <div class="items">
-        <a href="#"><img src="chrome.png" alt="">Chrome</a>
-        <a href="#"><img src="firefox.png" alt="">Firefox</a>
-      </div>
-    </details></div>
-    </section>
-    <section class="wrap">
-      <div class="stage">
-        <div class="window">
-          <div class="bar"><b></b><b></b><b></b><span class="address">example.com</span><img src="icon.png" alt=""></div>
-          <div class="screen">
-            <div class="skeleton" aria-hidden="true"><s></s><s></s><s></s><s></s></div>
-            <iframe src="demo-en.html" title="Clear this site"></iframe>
-          </div>
-        </div>
-      </div>
-      <p class="caption">Try it: this is the real popup, on a pretend site.</p>
-    </section>
-    <div id="how">
-      <section class="step wrap">
-        <div><p class="label">Step 1</p><h2>Open the site, then Unvisit.</h2><p class="lead">Click the icon in your toolbar, or press Alt+Shift+E. The site of the current tab is already selected.</p></div>
-        <div class="visual" aria-hidden="true"><div class="toolbar"><span class="address">example.com</span><img src="icon.png" alt=""></div><p class="keys"><kbd>Alt</kbd><kbd>Shift</kbd><kbd>E</kbd></p></div>
-      </section>
-      <section class="step wrap">
-        <div><p class="label">Step 2</p><h2>Choose what goes.</h2><p class="lead">Cookies, site data, cache, history. Untick what you want to keep: your choice is remembered.</p></div>
-        <div class="visual" aria-hidden="true"><div class="card"><div class="row"><i class=""></i>Cookies</div><div class="row"><i class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i>Site data</div><div class="row"><i class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i>Cache</div><div class="row"><i class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i>History</div></div></div>
-      </section>
-      <section class="step wrap">
-        <div><p class="label">Step 3</p><h2>Confirm. Done.</h2><p class="lead">A second click deletes, then the tab reloads as if it was your first visit.</p></div>
-        <div class="visual hanging" aria-hidden="true"><div class="mock"><div class="row"><i class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i><span><s></s><s></s></span></div><div class="row"><i class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i><span><s></s><s></s></span></div><div class="row"><i class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i><span><s></s><s></s></span></div><div class="fake">Confirm: cannot be undone</div><p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Cleared. Tab reloaded.</p></div></div>
-      </section>
-    </div>
-    <section class="faq wrap" id="faq">
-      <div><p class="label">FAQ</p><h2>Frequently asked questions.</h2></div>
-      <div>
-        <details><summary>Will I be signed out?<svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>If you clear cookies, yes, from the whole domain. Clearing from mail.google.com signs you out of all of google.com. Untick Cookies to stay signed in.</p></details>
-        <details><summary>Can I undo it?<svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>No. That is why the button asks you to confirm.</p></details>
-        <details><summary>Are downloads or saved passwords deleted?<svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>No. Unvisit does not touch downloads, saved passwords or bookmarks.</p></details>
-        <details><summary>Is it the same on Firefox?<svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Almost. Firefox cannot delete the cache of a single site, so the page is reloaded without it, and other subdomains may keep their site data.</p></details>
-        <details><summary>Does it collect data?<svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>No. Everything happens in your browser.</p></details>
-      </div>
-    </section>
-    <section class="end">
-      <h2>One site less to remember you.</h2>
-      <p class="lead">Install Unvisit and clean a site in two clicks.</p>
-      <div class="actions"><details class="menu">
-      <summary class="button primary"><span class="browser"><img src="chrome.png" alt=""></span>Get extension<svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
-      <div class="items">
-        <a href="#"><img src="chrome.png" alt="">Chrome</a>
-        <a href="#"><img src="firefox.png" alt="">Firefox</a>
-      </div>
-    </details></div>
-    </section>
-  </main>
-  <footer><div class="wrap">
-    <div class="columns">
-      <div>
-        <a class="brand" href="index.html"><img src="icon.png" alt="">Unvisit</a>
-        <p class="label">Language</p>
-        <details class="menu language up">
-          <summary class="button">English<svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
-          <div class="items">
-            <a href="index.html" data-lang="en" lang="en" aria-current="true">English<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></a>
-            <a href="fr.html" data-lang="fr" lang="fr">Français</a>
-          </div>
-        </details>
-      </div>
-      <nav><p class="label">Product</p><a href="index.html#how">Learn more</a><a href="index.html#faq">FAQ</a></nav>
-      <nav><p class="label">Legal</p><a href="privacy.html">Privacy</a></nav>
-    </div>
-    <p class="wordmark" aria-hidden="true">Unvisit</p>
-  </div></footer>
-  <script src="site.js"></script>
+<body data-page="home">
+  <script type="module" src="/src/main.ts"></script>
 </body>
 </html>

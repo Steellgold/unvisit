@@ -30,7 +30,7 @@ const bare = (size, padding = 0) =>
 for (const size of [16, 32, 48]) shoot(bare(size), size, size, `extension/icons/${size}.png`);
 // Store guideline: 96px artwork inside 128px.
 shoot(bare(128, 16), 128, 128, 'extension/icons/128.png');
-shoot(bare(128), 128, 128, 'site/icon.png');
+shoot(bare(128), 128, 128, 'site/public/icon.png');
 copyFileSync('extension/icons/128.png', `${out}/icon-128x128.png`);
 
 const escape = (s) => s.replaceAll('&', '&amp;').replaceAll('"', '&quot;');

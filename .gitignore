@@ -1,2 +1,4 @@
 build/
 store/
+node_modules/
+dist/
