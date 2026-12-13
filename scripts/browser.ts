@@ -2,7 +2,7 @@
 import { existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 
-export function chromium() {
+export function chromium(): string {
   if (process.env.CHROMIUM) return process.env.CHROMIUM;
   const root = join(process.env.LOCALAPPDATA ?? '', 'ms-playwright');
   for (const dir of existsSync(root) ? readdirSync(root).filter((d) => d.startsWith('chromium-')) : []) {

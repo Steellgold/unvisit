@@ -3,14 +3,15 @@ import assert from 'node:assert';
 import { spawn } from 'node:child_process';
 import { mkdtempSync, readFileSync, rmSync, writeFileSync, appendFileSync } from 'node:fs';
 import { createServer } from 'node:http';
+import type { AddressInfo } from 'node:net';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
-import { buildFirefox } from './build.mjs';
+import { buildFirefox } from './build.ts';
 
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-async function until(check, what) {
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+async function until<T>(check: () => T | Promise<T>, what: string): Promise<NonNullable<T>> {
   for (let i = 0; i < 150; i++) {
-    const value = await check().catch(() => false);
+    const value = await Promise.resolve(check()).catch(() => undefined);
     if (value) return value;
     await sleep(100);
   }
@@ -20,7 +21,7 @@ async function until(check, what) {
 const tmp = mkdtempSync(join(tmpdir(), 'unvisit-ff-'));
 const extension = buildFirefox(join(tmp, 'extension'));
 // Test-only additions: a test cannot click the toolbar icon, so visiting #open does it.
-const manifest = JSON.parse(readFileSync(join(extension, 'manifest.json')));
+const manifest = JSON.parse(readFileSync(join(extension, 'manifest.json'), 'utf8'));
 manifest.permissions.push('tabs');
 manifest.host_permissions = ['<all_urls>'];
 // Firefox upgrades http requests from MV3 extension pages by default, which would break the report to the test server.
@@ -45,18 +46,18 @@ const wait = () => new Promise((r) => setTimeout(r, 100));
   button.click();
   button.click();
   for (let i = 0; i < 150 && button.disabled; i++) await wait();
-  await report({ step: 'done', text: status.textContent, className: status.className });
+  await report({ step: 'done', text: statusLine.textContent, className: statusLine.className });
 })();
 `);
 
-const reports = [];
+const reports: { step: string; site?: string; disabled?: boolean; text?: string; className?: string }[] = [];
 const server = createServer((request, response) => {
   if (request.method !== 'POST') return response.end('<title>site</title>ok');
   let body = '';
   request.on('data', (chunk) => (body += chunk));
   request.on('end', () => { reports.push(JSON.parse(body)); response.end(); });
 }).listen(0);
-const port = server.address().port;
+const { port } = server.address() as AddressInfo;
 appendFileSync(join(extension, 'popup.js'), `var PORT = ${port};\n`);
 
 const hosts = 'site.test,app.site.test,other.test';
@@ -71,32 +72,32 @@ const firefox = spawn(process.env.FIREFOX ?? 'C:/Program Files/Mozilla Firefox/f
   ['--headless', '--no-remote', '--profile', profile, `--remote-debugging-port=${bidiPort}`],
   { stdio: 'ignore' });
 
-let socket;
+let socket: WebSocket | undefined;
 try {
-  socket = await until(() => new Promise((done, fail) => {
+  socket = await until(() => new Promise<WebSocket>((done, fail) => {
     const ws = new WebSocket(`ws://127.0.0.1:${bidiPort}/session`);
     ws.onopen = () => done(ws);
     ws.onerror = fail;
   }), 'Firefox start');
   let id = 0;
-  const pending = new Map();
-  socket.onmessage = ({ data }) => {
+  const pending = new Map<number, (message: any) => void>();
+  socket!.onmessage = ({ data }) => {
     const message = JSON.parse(data);
     pending.get(message.id)?.(message);
   };
-  const send = (method, params = {}) => new Promise((done, fail) => {
+  const send = (method: string, params = {}) => new Promise<any>((done, fail) => {
     pending.set(++id, (m) => (m.type === 'error' ? fail(new Error(`${method}: ${m.message}`)) : done(m.result)));
-    socket.send(JSON.stringify({ id, method, params }));
+    socket!.send(JSON.stringify({ id, method, params }));
   });
   await send('session.new', { capabilities: {} });
   await send('webExtension.install', { extensionData: { type: 'path', path: resolve(extension) } });
 
-  let siteContext;
-  const open = async (url) => {
+  let siteContext = '';
+  const open = async (url: string) => {
     const { context } = await send('browsingContext.create', { type: 'tab' });
     await send('browsingContext.navigate', { context, url, wait: 'complete' });
     siteContext = context;
-    return async (expression) => {
+    return async (expression: string): Promise<any> => {
       const { result, type, exceptionDetails } = await send('script.evaluate',
         { expression, target: { context }, awaitPromise: true });
       if (type === 'exception') throw new Error(exceptionDetails.text);
@@ -118,7 +119,7 @@ try {
   const sub = await open(`http://app.site.test:${port}/`);
   await sub(fill);
   await sleep(1500);
-  await send('browsingContext.close', { context: siteContext });
+  await send('browsingContext.close', { context: siteContext! });
   await sleep(1500);
   const site = await open(`http://site.test:${port}/`);
   await site(fill);

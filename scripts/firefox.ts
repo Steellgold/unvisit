@@ -14,12 +14,14 @@ export const overrides = {
   },
 };
 
-export function firefoxMessages(lang, messages) {
+export type Lang = keyof typeof overrides;
+
+export function firefoxMessages(lang: Lang, messages: Record<string, { message: string }>) {
   for (const [key, message] of Object.entries(overrides[lang])) messages[key] = { message };
   return messages;
 }
 
-export function firefoxManifest(manifest) {
+export function firefoxManifest(manifest: Record<string, any>) {
   // Firefox popups already have rounded corners, and a framed extension page only gets storage and runtime there:
   // the regular popup replaces the in-page panel.
   const { minimum_chrome_version, web_accessible_resources, ...rest } = manifest;

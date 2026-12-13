@@ -1,14 +1,16 @@
 // Loads the real extension in Chromium and checks that only the visited site gets wiped.
 import assert from 'node:assert';
 import { spawn } from 'node:child_process';
-import { cpSync, existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { createServer } from 'node:http';
+import type { AddressInfo } from 'node:net';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { chromium } from './browser.mjs';
+import { chromium } from './browser.ts';
+import { buildChrome } from './build.ts';
 
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-async function until(check, what) {
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+async function until<T>(check: () => T | Promise<T>, what: string): Promise<NonNullable<T>> {
   for (let i = 0; i < 100; i++) {
     const value = await check();
     if (value) return value;
@@ -18,16 +20,15 @@ async function until(check, what) {
 }
 
 const tmp = mkdtempSync(join(tmpdir(), 'unvisit-e2e-'));
-const extension = join(tmp, 'extension');
-cpSync('extension', extension, { recursive: true });
+const extension = buildChrome(join(tmp, 'extension'));
 // Test-only additions: a test cannot click the toolbar icon, which is what grants activeTab.
-const manifest = JSON.parse(readFileSync(join(extension, 'manifest.json')));
+const manifest = JSON.parse(readFileSync(join(extension, 'manifest.json'), 'utf8'));
 manifest.permissions.push('tabs');
 manifest.host_permissions = ['<all_urls>'];
 writeFileSync(join(extension, 'manifest.json'), JSON.stringify(manifest));
 
 const server = createServer((_, res) => res.end('<title>site</title>ok')).listen(0);
-const port = server.address().port;
+const { port } = server.address() as AddressInfo;
 const target = `http://localhost:${port}/`;
 const other = `http://127.0.0.1:${port}/`;
 
@@ -37,28 +38,28 @@ const browser = spawn(chromium(), [
   `--load-extension=${extension}`, `--disable-extensions-except=${extension}`, '--no-first-run', 'about:blank',
 ], { stdio: 'ignore' });
 
-let socket;
+let socket: WebSocket | undefined;
 try {
   const portFile = join(profile, 'DevToolsActivePort');
   await until(() => existsSync(portFile) && readFileSync(portFile, 'utf8').includes('\n'), 'browser start');
   const [debugPort, path] = readFileSync(portFile, 'utf8').split('\n');
   socket = new WebSocket(`ws://127.0.0.1:${debugPort}${path}`);
-  await new Promise((r) => (socket.onopen = r));
+  await new Promise((r) => (socket!.onopen = r));
 
   let id = 0;
-  const pending = new Map();
-  socket.onmessage = ({ data }) => {
+  const pending = new Map<number, (message: any) => void>();
+  socket!.onmessage = ({ data }) => {
     const message = JSON.parse(data);
     pending.get(message.id)?.(message);
   };
-  const send = (method, params, sessionId) => new Promise((resolve, reject) => {
+  const send = (method: string, params?: object, sessionId?: string) => new Promise<any>((resolve, reject) => {
     pending.set(++id, (m) => (m.error ? reject(new Error(m.error.message)) : resolve(m.result)));
-    socket.send(JSON.stringify({ id, method, params, sessionId }));
+    socket!.send(JSON.stringify({ id, method, params, sessionId }));
   });
-  const open = async (url, background = false) => {
+  const open = async (url: string, background = false) => {
     const { targetId } = await send('Target.createTarget', { url, background });
     const { sessionId } = await send('Target.attachToTarget', { targetId, flatten: true });
-    const evaluate = async (expression) => {
+    const evaluate = async (expression: string): Promise<any> => {
       const { result, exceptionDetails } = await send('Runtime.evaluate',
         { expression, awaitPromise: true, returnByValue: true }, sessionId);
       if (exceptionDetails) throw new Error(exceptionDetails.exception?.description);
@@ -68,7 +69,9 @@ try {
     return { targetId, evaluate };
   };
 
-  const worker = await until(async () => (await send('Target.getTargets')).targetInfos
+  type Target = { targetId: string; type: string; url: string };
+  const targets = async (): Promise<Target[]> => (await send('Target.getTargets')).targetInfos;
+  const worker = await until(async () => (await targets())
     .find((t) => t.url.endsWith('/background.js')), 'extension load');
   const fill = `(async () => {
     document.cookie = 'k=1; max-age=999';
@@ -84,9 +87,9 @@ try {
   await site.evaluate(fill);
   await send('Target.activateTarget', { targetId: site.targetId });
 
-  const attach = async (targetId) => {
+  const attach = async (targetId: string) => {
     const { sessionId } = await send('Target.attachToTarget', { targetId, flatten: true });
-    return async (expression) => {
+    return async (expression: string): Promise<any> => {
       const { result, exceptionDetails } = await send('Runtime.evaluate',
         { expression, awaitPromise: true, returnByValue: true }, sessionId);
       if (exceptionDetails) throw new Error(exceptionDetails.exception?.description);
@@ -95,9 +98,9 @@ try {
   };
   const background = await attach(worker.targetId);
   const extensionUrl = worker.url.replace('background.js', '');
-  const frames = async () => (await send('Target.getTargets')).targetInfos
+  const frames = async () => (await targets())
     .filter((t) => t.type === 'iframe' && t.url.startsWith(extensionUrl + 'popup.html#'));
-  const panelFrame = async (not) => {
+  const panelFrame = async (not?: string) => {
     const frame = await until(async () => (await frames()).find((f) => f.targetId !== not), 'panel');
     const evaluate = await attach(frame.targetId);
     await until(() => evaluate(`document.getElementById('clear')?.disabled === false`), 'panel ready');

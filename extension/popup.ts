@@ -1,35 +1,35 @@
-const form = document.getElementById('form');
-const button = document.getElementById('clear');
-const status = document.getElementById('status');
-const inputs = [...form.querySelectorAll('input')];
-const t = (key, ...args) => chrome.i18n.getMessage(key, args.map(String));
-let tab, domain, armed = false;
+const form = document.getElementById('form') as HTMLFormElement;
+const button = document.getElementById('clear') as HTMLButtonElement;
+const statusLine = document.getElementById('status')!;
+const inputs = [...form.querySelectorAll('input')] as HTMLInputElement[];
+const t = (key: string, ...args: unknown[]) => chrome.i18n.getMessage(key, args.map(String));
+let tab: chrome.tabs.Tab, domain: string, armed = false;
 // Framed in the page as a rounded panel, or opened as a regular popup.
 const framed = window !== window.top;
 
 // Deletion cannot be undone: the first click arms the button, the second one deletes.
-const arm = (value) => {
+const arm = (value: boolean) => {
   armed = value;
   button.classList.toggle('confirm', value);
   button.textContent = t(value ? 'confirm' : 'clear');
 };
 
-async function clear(wanted) {
+async function clear(wanted: Record<string, boolean>) {
   // History is read first: it is also the list of subdomains and ports to wipe.
   const pages = await findPages(domain);
   const isIp = /^[\d.]+$|^\[/.test(domain);
   const hosts = isIp ? [domain] : [domain, 'www.' + domain];
   const origins = [...new Set([
-    new URL(tab.url).origin,
+    new URL(tab.url!).origin,
     ...hosts.flatMap((host) => ['https://' + host, 'http://' + host]),
-    ...pages.map((page) => new URL(page.url).origin),
+    ...pages.map((page) => new URL(page.url!).origin),
   ])];
 
   // sessionStorage lives in the tab, browsingData cannot reach it.
   if (wanted.storage) {
     await chrome.scripting.executeScript({
-      target: { tabId: tab.id },
-      func: async (firefox) => {
+      target: { tabId: tab.id! },
+      func: async (firefox: boolean) => {
         sessionStorage.clear();
         // The open page holds its localStorage in memory: Firefox does not drop it through browsingData.
         localStorage.clear();
@@ -39,7 +39,7 @@ async function clear(wanted) {
         await (async () => Promise.all((await caches.keys()).map((key) => caches.delete(key))))().catch(() => {});
         for (const { name } of await indexedDB.databases()) {
           await new Promise((resolve) => {
-            const request = indexedDB.deleteDatabase(name);
+            const request = indexedDB.deleteDatabase(name!);
             request.onsuccess = request.onerror = request.onblocked = resolve;
           });
         }
@@ -57,7 +57,7 @@ async function clear(wanted) {
     ...(wanted.cache && !isFirefox && { cache: true }),
   };
   const filter = isFirefox ? { hostnames: [...new Set(origins.map((origin) => new URL(origin).hostname))] } : { origins };
-  if (Object.keys(types).length) await chrome.browsingData.remove(filter, types);
+  if (Object.keys(types).length) await chrome.browsingData.remove(filter as chrome.browsingData.RemovalOptions, types);
 
   if (wanted.history) await deletePages(pages);
 }
@@ -75,17 +75,17 @@ form.addEventListener('submit', async (event) => {
   const wanted = Object.fromEntries(inputs.map((i) => [i.name, i.checked]));
   arm(false);
   button.disabled = true;
-  status.className = '';
-  status.textContent = t('working');
+  statusLine.className = '';
+  statusLine.textContent = t('working');
   try {
     await clear(wanted);
     const reply = await chrome.runtime.sendMessage({ type: 'finish', tabId: tab.id, domain, history: wanted.history, bypassCache: wanted.cache, framed });
     if (reply.error) throw new Error(reply.error);
-    status.textContent = t('done');
-    if (wanted.history) document.getElementById('count').textContent = t('historyHint', 0);
+    statusLine.textContent = t('done');
+    if (wanted.history) document.getElementById('count')!.textContent = t('historyHint', 0);
   } catch (error) {
-    status.className = 'error';
-    status.textContent = t('failed', error.message);
+    statusLine.className = 'error';
+    statusLine.textContent = t('failed', (error as Error).message);
   }
   button.disabled = false;
 });
@@ -102,23 +102,23 @@ async function init() {
   }
 
   document.documentElement.lang = chrome.i18n.getUILanguage();
-  for (const element of document.querySelectorAll('[data-i18n]')) element.textContent = t(element.dataset.i18n);
-  if (done) status.textContent = t('done');
+  for (const element of document.querySelectorAll<HTMLElement>('[data-i18n]')) element.textContent = t(element.dataset.i18n!);
+  if (done) statusLine.textContent = t('done');
 
-  const { unchecked = [] } = await chrome.storage.local.get('unchecked');
+  const { unchecked = [] } = await chrome.storage.local.get<{ unchecked?: string[] }>('unchecked');
   for (const input of inputs) input.checked = !unchecked.includes(input.name);
 
   const [active] = await chrome.tabs.query({ active: true, currentWindow: true });
   tab = active;
   const url = tab?.url ? new URL(tab.url) : null;
   if (!url || !/^https?:$/.test(url.protocol)) {
-    document.getElementById('site').textContent = t('noSite');
+    document.getElementById('site')!.textContent = t('noSite');
     return;
   }
   domain = url.hostname.replace(/^www\./, '');
-  document.getElementById('site').textContent = domain;
+  document.getElementById('site')!.textContent = domain;
   button.disabled = !inputs.some((i) => i.checked);
-  document.getElementById('count').textContent = t('historyHint', (await findPages(domain)).length);
+  document.getElementById('count')!.textContent = t('historyHint', (await findPages(domain)).length);
 }
 
 init();

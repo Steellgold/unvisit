@@ -3,11 +3,19 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "test": "node test/popup.test.js",
-    "test:e2e": "node scripts/e2e.mjs",
-    "assets": "node scripts/assets.mjs",
+    "typecheck": "tsc -p tsconfig.json && tsc -p extension --noEmit",
+    "build": "node scripts/build.ts",
+    "test": "npm run typecheck && npm run build && node test/popup.test.ts",
+    "test:e2e": "node scripts/e2e.ts",
+    "test:firefox": "node scripts/e2e-firefox.ts",
+    "assets": "npm run build && node scripts/assets.ts",
     "site": "npm --prefix site run dev",
-    "package": "node scripts/build.mjs",
-    "test:firefox": "node scripts/e2e-firefox.mjs"
-  }
+    "package": "node scripts/build.ts --zip"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  },
+  "type": "module"
 }

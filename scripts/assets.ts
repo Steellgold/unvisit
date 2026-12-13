@@ -4,8 +4,12 @@ import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } fro
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { headlessShell } from './browser.mjs';
-import { popup } from './popup-demo.mjs';
+import { headlessShell } from './browser.ts';
+import type { Lang } from './firefox.ts';
+import { popup } from './popup-demo.ts';
+
+type Copy = [title: string, subtitle: string];
+type Shots = Record<Lang, Record<string, [copy: Copy, act: string]>>;
 
 const tmp = mkdtempSync(join(tmpdir(), 'unvisit-'));
 const icon = readFileSync('scripts/icon.svg', 'utf8');
@@ -15,7 +19,7 @@ for (const folder of [`${out}/screenshots-global`, `${out}/screenshots-en`, `${o
   mkdirSync(folder, { recursive: true });
 }
 
-function shoot(html, width, height, file, scale = 1) {
+function shoot(html: string, width: number, height: number, file: string, scale = 1) {
   const page = join(tmp, 'page.html');
   writeFileSync(page, html);
   execFileSync(headlessShell(), [
@@ -25,7 +29,7 @@ function shoot(html, width, height, file, scale = 1) {
   ], { stdio: 'ignore', timeout: 60000 });
 }
 
-const bare = (size, padding = 0) =>
+const bare = (size: number, padding = 0) =>
   `<style>*{margin:0}svg{display:block;width:${size - 2 * padding}px;height:${size - 2 * padding}px;padding:0;margin:${padding}px}</style>${icon}`;
 for (const size of [16, 32, 48]) shoot(bare(size), size, size, `extension/icons/${size}.png`);
 // Store guideline: 96px artwork inside 128px.
@@ -33,8 +37,8 @@ shoot(bare(128, 16), 128, 128, 'extension/icons/128.png');
 shoot(bare(128), 128, 128, 'site/public/icon.png');
 copyFileSync('extension/icons/128.png', `${out}/icon-128x128.png`);
 
-const escape = (s) => s.replaceAll('&', '&amp;').replaceAll('"', '&quot;');
-const base = (width, height, css, body) => `<!doctype html><meta charset="utf-8">
+const escape = (s: string) => s.replaceAll('&', '&amp;').replaceAll('"', '&quot;');
+const base = (width: number, height: number, css: string, body: string) => `<!doctype html><meta charset="utf-8">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500&display=swap">
 <style>
   * { margin: 0; box-sizing: border-box; }
@@ -54,13 +58,13 @@ const base = (width, height, css, body) => `<!doctype html><meta charset="utf-8"
 </style>${body}`;
 
 // A browser window with the real popup open in it. `act` drives the popup into the state to show.
-const browser = (lang, act = '', style = '', firefox = false) => `<div class="window" style="${style}">
+const browser = (lang: Lang, act = '', style = '', firefox = false) => `<div class="window" style="${style}">
   <div class="bar"><b></b><b></b><b></b><span>example.com</span>${icon}</div>
   <div class="skeleton"><s style="width:42%;height:28px"></s><s style="width:52%"></s><s style="width:46%"></s><s style="width:50%;height:220px"></s></div>
   <iframe srcdoc="${escape(popup(lang, firefox) + (act && `<script>setTimeout(() => { ${act} }, 300)</script>`))}"></iframe>
 </div>`;
 
-const screenshot = (lang, [title, subtitle], act) => base(1280, 800, `
+const screenshot = (lang: Lang, [title, subtitle]: Copy, act: string) => base(1280, 800, `
   header { height: 208px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
   h1 { font-size: 52px; }
   p { margin-top: 14px; font-size: 21px; }
@@ -69,7 +73,7 @@ const screenshot = (lang, [title, subtitle], act) => base(1280, 800, `
 <div class="stage">${browser(lang, act, 'left:90px;right:90px;top:40px;bottom:0')}</div>`);
 
 const click = "document.getElementById('clear').click()";
-const shots = {
+const shots: Shots = {
   en: {
     'screenshots-en/1-popup': [['Forget one site. Keep the rest.', 'Cookies, cache, storage and history of the site you are on.'], ''],
     'screenshots-en/2-confirm': [['Nothing is deleted by accident.', 'A second click confirms, and only this site is cleared.'], click],
@@ -81,7 +85,7 @@ const shots = {
     'screenshots-fr/2-confirmation': [['Rien n’est effacé par erreur.', 'Un second clic confirme, et seul ce site est effacé.'], click],
   },
 };
-for (const [lang, set] of Object.entries(shots)) {
+for (const [lang, set] of Object.entries(shots) as [Lang, Shots[Lang]][]) {
   for (const [file, [copy, act]] of Object.entries(set)) shoot(screenshot(lang, copy, act), 1280, 800, `${out}/${file}.png`);
 }
 
@@ -105,7 +109,7 @@ ${browser('en', '', 'left:700px;right:72px;top:44px;bottom:0')}</div>`), 1400, 5
 // Mozilla: icons in three sizes, screenshots at 2400x1800 (a 1200x900 page at double density).
 for (const size of [32, 64, 128]) shoot(bare(size), size, size, `${firefoxOut}/icon-${size}x${size}.png`);
 
-const wide = (lang, [title, subtitle], act) => base(1200, 900, `
+const wide = (lang: Lang, [title, subtitle]: Copy, act: string) => base(1200, 900, `
   header { height: 230px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 0 40px; }
   h1 { font-size: 50px; }
   p { margin-top: 14px; font-size: 21px; }
@@ -113,7 +117,7 @@ const wide = (lang, [title, subtitle], act) => base(1200, 900, `
 `<header><h1>${title}</h1><p>${subtitle}</p></header>
 <div class="stage">${browser(lang, act, 'left:70px;right:70px;top:56px;bottom:0', true)}</div>`);
 
-const firefoxShots = {
+const firefoxShots: Shots = {
   en: {
     '1-popup': [['Forget one site. Keep the rest.', 'Cookies, site data and history of the site you are on.'], ''],
     '2-confirm': [['Nothing is deleted by accident.', 'A second click confirms, and only this site is cleared.'], click],
@@ -127,7 +131,7 @@ const firefoxShots = {
     '4-efface': [['Repartez à neuf.', 'L’onglet se recharge une fois tout effacé.'], `${click}; ${click}`],
   },
 };
-for (const [lang, set] of Object.entries(firefoxShots)) {
+for (const [lang, set] of Object.entries(firefoxShots) as [Lang, Shots[Lang]][]) {
   for (const [file, [copy, act]] of Object.entries(set)) {
     shoot(wide(lang, copy, act), 1200, 900, `${firefoxOut}/screenshots-${lang}/${file}.png`, 2);
   }

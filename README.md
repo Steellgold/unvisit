@@ -1,17 +1,18 @@
 # Unvisit
 
 Chrome extension that deletes the data of one website: cookies, cache, site storage and history.
-The extension has no framework, no build step and no dependency. The website is Vite and TypeScript.
+Extension, scripts and website are written in TypeScript. The extension has no framework and no runtime dependency.
 
 ## Use it locally
 
-`chrome://extensions`, enable Developer mode, "Load unpacked", pick `extension/`.
+`npm install`, `npm run build`, then `chrome://extensions`, enable Developer mode, "Load unpacked", pick `build/chrome/`.
 
 ## Commands
 
 | Command | What it does |
 |---|---|
-| `npm test` | Logic test against a fake browser API |
+| `npm test` | Type check, build and logic test against a fake browser API |
+| `npm run build` | Compiles to `build/chrome/` and `build/firefox/` |
 | `npm run test:e2e` | Loads the extension in Chromium and checks that only the target site is wiped |
 | `npm run test:firefox` | Same in the installed Firefox |
 | `npm run assets` | Regenerates icons and store images |
@@ -22,9 +23,9 @@ The extension has no framework, no build step and no dependency. The website is 
 
 ## Layout
 
-- `extension/` what ships
+- `extension/` sources of the extension
 - `test/`, `scripts/` tests and tooling
-- `build/firefox/` generated Firefox variant (`scripts/firefox.mjs` lists the differences)
+- `build/chrome/`, `build/firefox/` what ships (`scripts/firefox.ts` lists the Firefox differences)
 - `site/` website (Vite, TypeScript), deployed on Vercel with `site` as root directory
 
 ## Release

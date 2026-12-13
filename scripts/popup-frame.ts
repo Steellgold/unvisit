@@ -1,5 +1,8 @@
 // Turns the popup sources into one standalone page fed by a fake browser API. No Node API: the website uses it too.
-export function frame({ html, css, shared, script }, m, lang) {
+export type Sources = { html: string; css: string; shared: string; script: string };
+export type Messages = Record<string, { message: string }>;
+
+export function frame({ html, css, shared, script }: Sources, m: Messages, lang: string): string {
   const stub = `<style>body { min-height: 100vh; }</style>
   <script>
     const m = ${JSON.stringify(m)};
