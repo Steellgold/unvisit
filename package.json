@@ -1,0 +1,13 @@
+{
+  "name": "unvisit",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node test/popup.test.js",
+    "test:e2e": "node scripts/e2e.mjs",
+    "assets": "node scripts/assets.mjs",
+    "site": "node scripts/site.mjs",
+    "package": "node scripts/build.mjs",
+    "test:firefox": "node scripts/e2e-firefox.mjs"
+  }
+}

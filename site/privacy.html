@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unvisit: Privacy policy</title>
+  <meta name="description" content="Unvisit wipes the cookies, cache, storage and history of the site you are on, and leaves everything else alone.">
+  <script>
+    const wanted = localStorage.getItem('lang') || (navigator.language.startsWith('fr') ? 'fr' : 'en');
+    if (wanted !== 'en') location.replace({"en":"privacy.html","fr":"privacy-fr.html"}[wanted] + location.hash);
+  </script>
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><div class="wrap">
+    <a class="brand" href="index.html"><img src="icon.png" alt="">Unvisit</a>
+    <details class="menu">
+      <summary class="button "><span class="browser"><img src="chrome.png" alt=""></span>Get extension<svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <div class="items">
+        <a href="#"><img src="chrome.png" alt="">Chrome</a>
+        <a href="#"><img src="firefox.png" alt="">Firefox</a>
+      </div>
+    </details>
+  </div></header>
+  <main>
+    <article class="wrap">
+      <h1>Privacy policy</h1>
+      <p class="tagline">Last updated: December 13, 2026</p>
+      <p>Unvisit does not collect, store on a server, sell or share any user data. It has no account, analytics or server.</p>
+      <p>The extension reads the address of the current tab and your browsing history, only to delete the data of that site. This happens inside your browser. Your checkbox choices are saved on your device.</p>
+      <p>The popup and this website load their font from Google Fonts. Google receives your IP address and browser details with that request, never the site you are clearing.</p>
+      <p>Unvisit’s use of information received from Chrome APIs adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements. Your browsing history is never transmitted, sold or shared.</p>
+      <p>This website keeps your language choice in your browser.</p>
+    </article>
+  </main>
+  <footer><div class="wrap">
+    <div class="columns">
+      <div>
+        <a class="brand" href="index.html"><img src="icon.png" alt="">Unvisit</a>
+        <p class="label">Language</p>
+        <details class="menu language up">
+          <summary class="button">English<svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="items">
+            <a href="privacy.html" data-lang="en" lang="en" aria-current="true">English<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></a>
+            <a href="privacy-fr.html" data-lang="fr" lang="fr">Français</a>
+          </div>
+        </details>
+      </div>
+      <nav><p class="label">Product</p><a href="index.html#how">Learn more</a><a href="index.html#faq">FAQ</a></nav>
+      <nav><p class="label">Legal</p><a href="privacy.html">Privacy</a></nav>
+    </div>
+    <p class="wordmark" aria-hidden="true">Unvisit</p>
+  </div></footer>
+  <script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+:root {
+  color-scheme: light;
+  --foreground: #0a0a0a;
+  --muted: #f5f5f5;
+  --muted-foreground: #737373;
+  --primary: #bdf0d2;
+  --border: #e5e5e5;
+  --destructive: #e40014;
+}
+
+* { box-sizing: border-box; margin: 0; }
+
+body {
+  width: 320px;
+  padding: 20px 16px 16px;
+  background: linear-gradient(to top, #e4f9ec, #fff 55%);
+  color: var(--foreground);
+  font: 14px/1.45 "Google Sans Flex", system-ui, sans-serif;
+}
+
+header { text-align: center; margin-bottom: 16px; }
+h1 { font-size: 22px; font-weight: 500; letter-spacing: -0.025em; }
+#site { color: var(--muted-foreground); overflow-wrap: anywhere; }
+
+fieldset {
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: #fff;
+  overflow: hidden;
+}
+
+b { font-weight: 500; }
+label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+label + label { border-top: 1px solid var(--border); }
+label:hover { background: var(--muted); }
+small { display: block; font-size: 12px; font-weight: 400; color: var(--muted-foreground); }
+
+input {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  flex: none;
+  border: 1.5px solid #a3a3a3;
+  border-radius: 6px;
+  background: #fff center / 12px no-repeat;
+  cursor: pointer;
+}
+input:checked {
+  border-color: #1f9d63;
+  background-color: #1f9d63;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");
+}
+
+button {
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--primary);
+  color: #000;
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+button:hover:enabled { filter: brightness(0.96); }
+button:disabled { opacity: 0.5; cursor: default; }
+button.confirm { background: var(--destructive); color: #fff; }
+
+:focus-visible { outline: 3px solid #3fbf7f; outline-offset: 1px; }
+
+#status { margin-top: 10px; text-align: center; font-size: 12px; color: var(--muted-foreground); }
+#status:empty { display: none; }
+#status.error { color: var(--destructive); }

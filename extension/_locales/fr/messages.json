@@ -1,0 +1,56 @@
+{
+  "name": {
+    "message": "Unvisit : effacer les données d’un site"
+  },
+  "description": {
+    "message": "Efface les cookies, le cache, le stockage et l’historique d’un seul site, en deux clics."
+  },
+  "title": {
+    "message": "Effacer ce site"
+  },
+  "cookies": {
+    "message": "Cookies"
+  },
+  "cookiesHint": {
+    "message": "Déconnecte de tout le domaine, sous-domaines compris"
+  },
+  "storage": {
+    "message": "Données du site"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Cache"
+  },
+  "cacheHint": {
+    "message": "Images et fichiers enregistrés"
+  },
+  "history": {
+    "message": "Historique"
+  },
+  "historyHint": {
+    "message": "Pages dans l’historique : $1"
+  },
+  "clear": {
+    "message": "Effacer les données"
+  },
+  "confirm": {
+    "message": "Confirmer : irréversible"
+  },
+  "working": {
+    "message": "Suppression…"
+  },
+  "done": {
+    "message": "C’est effacé. Onglet rechargé."
+  },
+  "failed": {
+    "message": "Échec : $1"
+  },
+  "noSite": {
+    "message": "Aucun site à effacer sur cette page"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": {
+    "message": "Unvisit: clear one site’s data"
+  },
+  "description": {
+    "message": "Wipe cookies, cache, storage and history for a single site, in two clicks."
+  },
+  "title": {
+    "message": "Clear this site"
+  },
+  "cookies": {
+    "message": "Cookies"
+  },
+  "cookiesHint": {
+    "message": "Signs you out of the whole domain, subdomains included"
+  },
+  "storage": {
+    "message": "Site data"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Cache"
+  },
+  "cacheHint": {
+    "message": "Saved images and files"
+  },
+  "history": {
+    "message": "History"
+  },
+  "historyHint": {
+    "message": "Pages in history: $1"
+  },
+  "clear": {
+    "message": "Clear data"
+  },
+  "confirm": {
+    "message": "Confirm: cannot be undone"
+  },
+  "working": {
+    "message": "Clearing…"
+  },
+  "done": {
+    "message": "Cleared. Tab reloaded."
+  },
+  "failed": {
+    "message": "Failed: $1"
+  },
+  "noSite": {
+    "message": "Nothing to clear on this page"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  }
+}

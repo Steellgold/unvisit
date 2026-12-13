@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unvisit: Politique de confidentialité</title>
+  <meta name="description" content="Unvisit efface les cookies, le cache, le stockage et l’historique du site où vous êtes, et ne touche à rien d’autre.">
+  <script>
+    const wanted = localStorage.getItem('lang') || (navigator.language.startsWith('fr') ? 'fr' : 'en');
+    if (wanted !== 'fr') location.replace({"en":"privacy.html","fr":"privacy-fr.html"}[wanted] + location.hash);
+  </script>
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><div class="wrap">
+    <a class="brand" href="fr.html"><img src="icon.png" alt="">Unvisit</a>
+    <details class="menu">
+      <summary class="button "><span class="browser"><img src="chrome.png" alt=""></span>Installer l’extension<svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <div class="items">
+        <a href="#"><img src="chrome.png" alt="">Chrome</a>
+        <a href="#"><img src="firefox.png" alt="">Firefox</a>
+      </div>
+    </details>
+  </div></header>
+  <main>
+    <article class="wrap">
+      <h1>Politique de confidentialité</h1>
+      <p class="tagline">Dernière mise à jour : 13 décembre 2026</p>
+      <p>Unvisit ne collecte, ne stocke sur un serveur, ne vend et ne partage aucune donnée. Ni compte, ni statistiques, ni serveur.</p>
+      <p>L’extension lit l’adresse de l’onglet actif et votre historique, uniquement pour supprimer les données de ce site. Tout se passe dans votre navigateur. Vos cases cochées sont mémorisées sur votre appareil.</p>
+      <p>La popup et ce site chargent leur police depuis Google Fonts. Google reçoit alors votre adresse IP et des informations sur le navigateur, jamais le site que vous effacez.</p>
+      <p>L’utilisation par Unvisit des informations reçues des API Chrome respecte le règlement du Chrome Web Store sur les données utilisateur, y compris les exigences d’utilisation limitée. Votre historique n’est jamais transmis, vendu ni partagé.</p>
+      <p>Ce site garde votre choix de langue dans votre navigateur.</p>
+    </article>
+  </main>
+  <footer><div class="wrap">
+    <div class="columns">
+      <div>
+        <a class="brand" href="fr.html"><img src="icon.png" alt="">Unvisit</a>
+        <p class="label">Langue</p>
+        <details class="menu language up">
+          <summary class="button">Français<svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="items">
+            <a href="privacy.html" data-lang="en" lang="en">English</a>
+            <a href="privacy-fr.html" data-lang="fr" lang="fr" aria-current="true">Français<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></a>
+          </div>
+        </details>
+      </div>
+      <nav><p class="label">Produit</p><a href="fr.html#how">En savoir plus</a><a href="fr.html#faq">FAQ</a></nav>
+      <nav><p class="label">Légal</p><a href="privacy-fr.html">Confidentialité</a></nav>
+    </div>
+    <p class="wordmark" aria-hidden="true">Unvisit</p>
+  </div></footer>
+  <script src="site.js"></script>
+</body>
+</html>

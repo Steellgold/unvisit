@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Unvisit</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500&display=swap">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1 data-i18n="title"></h1>
+    <p id="site">…</p>
+  </header>
+
+  <form id="form">
+    <fieldset>
+      <label><input type="checkbox" name="cookies" checked><span><b data-i18n="cookies"></b><small data-i18n="cookiesHint"></small></span></label>
+      <label><input type="checkbox" name="storage" checked><span><b data-i18n="storage"></b><small data-i18n="storageHint"></small></span></label>
+      <label><input type="checkbox" name="cache" checked><span><b data-i18n="cache"></b><small data-i18n="cacheHint"></small></span></label>
+      <label><input type="checkbox" name="history" checked><span><b data-i18n="history"></b><small id="count"></small></span></label>
+    </fieldset>
+    <button id="clear" disabled data-i18n="clear"></button>
+  </form>
+
+  <p id="status" role="status"></p>
+  <script src="shared.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
