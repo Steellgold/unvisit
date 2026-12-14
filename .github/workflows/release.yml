@@ -1,12 +1,14 @@
-name: Store packages
+name: Release
 
 on:
   workflow_dispatch:
+  # A new version in the manifest drafts its release.
   push:
-    tags: ['v*']
+    branches: [main]
+    paths: [extension/manifest.json]
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   package:
@@ -16,6 +18,8 @@ jobs:
       # Same line endings in the packages and in the source archive.
       - run: git config --global core.autocrlf false
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v7
         with:
           node-version: 24
@@ -42,3 +46,16 @@ jobs:
         with:
           path: store/firefox/unvisit-firefox-source-${{ env.VERSION }}.zip
           archive: false
+      # A draft: the notes are reviewed on GitHub, then published by hand. Nothing happens if the version already has one.
+      - name: Draft the release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view "v$VERSION" > /dev/null 2>&1 && exit 0
+          previous=$(git tag --list 'v*' --sort=-v:refname | head -1)
+          git log ${previous:+"$previous..HEAD"} --no-merges --format='- %s' > notes.md
+          gh release create "v$VERSION" --draft --target "$GITHUB_SHA" --title "Unvisit $VERSION" --notes-file notes.md \
+            "store/chrome/unvisit-chrome-$VERSION.zip" \
+            "store/firefox/unvisit-firefox-$VERSION.zip" \
+            "store/firefox/unvisit-firefox-source-$VERSION.zip"
