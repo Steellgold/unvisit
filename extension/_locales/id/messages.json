@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: hapus data satu situs"
+  },
+  "description": {
+    "message": "Hapus cookie, cache, penyimpanan, dan riwayat satu situs saja dalam dua klik."
+  },
+  "title": {
+    "message": "Bersihkan situs ini"
+  },
+  "cookies": {
+    "message": "Cookie"
+  },
+  "cookiesHint": {
+    "message": "Mengeluarkan Anda dari seluruh domain, termasuk subdomain"
+  },
+  "storage": {
+    "message": "Data situs"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Cache"
+  },
+  "cacheHint": {
+    "message": "Gambar dan file tersimpan"
+  },
+  "history": {
+    "message": "Riwayat"
+  },
+  "historyHint": {
+    "message": "Halaman di riwayat: $1"
+  },
+  "clear": {
+    "message": "Hapus data"
+  },
+  "confirm": {
+    "message": "Konfirmasi: tidak bisa dibatalkan"
+  },
+  "working": {
+    "message": "Menghapus…"
+  },
+  "done": {
+    "message": "Terhapus. Tab dimuat ulang."
+  },
+  "failed": {
+    "message": "Gagal: $1"
+  },
+  "noSite": {
+    "message": "Tidak ada yang bisa dihapus di halaman ini"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Belum pernah dibersihkan dengan Unvisit"
+  },
+  "lastCleared": {
+    "message": "Terakhir dibersihkan $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Lihat jumlah"
+  }
+}

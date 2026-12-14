@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: امسح بيانات موقع واحد"
+  },
+  "description": {
+    "message": "امسح ملفات تعريف الارتباط وذاكرة التخزين المؤقت والتخزين والسجل لموقع واحد بنقرتين."
+  },
+  "title": {
+    "message": "امسح هذا الموقع"
+  },
+  "cookies": {
+    "message": "ملفات تعريف الارتباط"
+  },
+  "cookiesHint": {
+    "message": "يسجّل خروجك من النطاق بأكمله، بما في ذلك النطاقات الفرعية"
+  },
+  "storage": {
+    "message": "بيانات الموقع"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "ذاكرة التخزين المؤقت"
+  },
+  "cacheHint": {
+    "message": "الصور والملفات المحفوظة"
+  },
+  "history": {
+    "message": "السجل"
+  },
+  "historyHint": {
+    "message": "الصفحات في السجل: $1"
+  },
+  "clear": {
+    "message": "مسح البيانات"
+  },
+  "confirm": {
+    "message": "تأكيد: لا يمكن التراجع"
+  },
+  "working": {
+    "message": "جارٍ المسح…"
+  },
+  "done": {
+    "message": "تم المسح وإعادة تحميل علامة التبويب."
+  },
+  "failed": {
+    "message": "فشل: $1"
+  },
+  "noSite": {
+    "message": "لا يوجد ما يمكن مسحه في هذه الصفحة"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "لم يُمسح من قبل باستخدام Unvisit"
+  },
+  "lastCleared": {
+    "message": "آخر مسح $1 · ‏$2×"
+  },
+  "showCookies": {
+    "message": "عرض العدد"
+  }
+}

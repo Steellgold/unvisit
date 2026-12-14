@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: wis de gegevens van één site"
+  },
+  "description": {
+    "message": "Wis cookies, cache, opslag en geschiedenis van één site met twee klikken."
+  },
+  "title": {
+    "message": "Deze site wissen"
+  },
+  "cookies": {
+    "message": "Cookies"
+  },
+  "cookiesHint": {
+    "message": "Logt je uit op het hele domein, inclusief subdomeinen"
+  },
+  "storage": {
+    "message": "Sitegegevens"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Cache"
+  },
+  "cacheHint": {
+    "message": "Opgeslagen afbeeldingen en bestanden"
+  },
+  "history": {
+    "message": "Geschiedenis"
+  },
+  "historyHint": {
+    "message": "Pagina’s in geschiedenis: $1"
+  },
+  "clear": {
+    "message": "Gegevens wissen"
+  },
+  "confirm": {
+    "message": "Bevestigen: niet terug te draaien"
+  },
+  "working": {
+    "message": "Wissen…"
+  },
+  "done": {
+    "message": "Gewist. Tabblad opnieuw geladen."
+  },
+  "failed": {
+    "message": "Mislukt: $1"
+  },
+  "noSite": {
+    "message": "Op deze pagina is niets te wissen"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Nog nooit gewist met Unvisit"
+  },
+  "lastCleared": {
+    "message": "Laatst gewist $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Aantal tonen"
+  }
+}

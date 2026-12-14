@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: șterge datele unui singur site"
+  },
+  "description": {
+    "message": "Șterge cookie-urile, memoria cache, stocarea și istoricul unui singur site din două clicuri."
+  },
+  "title": {
+    "message": "Curăță acest site"
+  },
+  "cookies": {
+    "message": "Cookie-uri"
+  },
+  "cookiesHint": {
+    "message": "Te deconectează de la tot domeniul, inclusiv subdomeniile"
+  },
+  "storage": {
+    "message": "Date ale site-ului"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Memorie cache"
+  },
+  "cacheHint": {
+    "message": "Imagini și fișiere salvate"
+  },
+  "history": {
+    "message": "Istoric"
+  },
+  "historyHint": {
+    "message": "Pagini în istoric: $1"
+  },
+  "clear": {
+    "message": "Șterge datele"
+  },
+  "confirm": {
+    "message": "Confirmă: nu poate fi anulat"
+  },
+  "working": {
+    "message": "Se șterge…"
+  },
+  "done": {
+    "message": "Șters. Fila a fost reîncărcată."
+  },
+  "failed": {
+    "message": "Eșec: $1"
+  },
+  "noSite": {
+    "message": "Nu e nimic de șters pe această pagină"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Niciodată curățat cu Unvisit"
+  },
+  "lastCleared": {
+    "message": "Curățat ultima dată $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Arată numărul"
+  }
+}

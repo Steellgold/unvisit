@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: izbriši podatke enega mesta"
+  },
+  "description": {
+    "message": "Z dvema klikoma izbrišite piškotke, predpomnilnik, shrambo in zgodovino enega spletnega mesta."
+  },
+  "title": {
+    "message": "Počisti to mesto"
+  },
+  "cookies": {
+    "message": "Piškotki"
+  },
+  "cookiesHint": {
+    "message": "Odjavi vas iz celotne domene, vključno s poddomenami"
+  },
+  "storage": {
+    "message": "Podatki mesta"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Predpomnilnik"
+  },
+  "cacheHint": {
+    "message": "Shranjene slike in datoteke"
+  },
+  "history": {
+    "message": "Zgodovina"
+  },
+  "historyHint": {
+    "message": "Strani v zgodovini: $1"
+  },
+  "clear": {
+    "message": "Izbriši podatke"
+  },
+  "confirm": {
+    "message": "Potrdi: ni mogoče razveljaviti"
+  },
+  "working": {
+    "message": "Brisanje…"
+  },
+  "done": {
+    "message": "Izbrisano. Zavihek je znova naložen."
+  },
+  "failed": {
+    "message": "Ni uspelo: $1"
+  },
+  "noSite": {
+    "message": "Na tej strani ni ničesar za brisanje"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Z Unvisit še ni počiščeno"
+  },
+  "lastCleared": {
+    "message": "Nazadnje počiščeno $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Pokaži število"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: notīriet vienas vietnes datus"
+  },
+  "description": {
+    "message": "Ar diviem klikšķiem dzēsiet vienas vietnes sīkfailus, kešatmiņu, krātuvi un vēsturi."
+  },
+  "title": {
+    "message": "Notīrīt šo vietni"
+  },
+  "cookies": {
+    "message": "Sīkfaili"
+  },
+  "cookiesHint": {
+    "message": "Atsakās no visa domēna, ieskaitot apakšdomēnus"
+  },
+  "storage": {
+    "message": "Vietnes dati"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Kešatmiņa"
+  },
+  "cacheHint": {
+    "message": "Saglabātie attēli un faili"
+  },
+  "history": {
+    "message": "Vēsture"
+  },
+  "historyHint": {
+    "message": "Lapas vēsturē: $1"
+  },
+  "clear": {
+    "message": "Notīrīt datus"
+  },
+  "confirm": {
+    "message": "Apstiprināt: nevar atsaukt"
+  },
+  "working": {
+    "message": "Notiek tīrīšana…"
+  },
+  "done": {
+    "message": "Notīrīts. Cilne pārlādēta."
+  },
+  "failed": {
+    "message": "Neizdevās: $1"
+  },
+  "noSite": {
+    "message": "Šajā lapā nav ko notīrīt"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Ar Unvisit vēl nav tīrīts"
+  },
+  "lastCleared": {
+    "message": "Pēdējoreiz tīrīts $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Rādīt skaitu"
+  }
+}

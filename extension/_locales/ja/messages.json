@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: 1つのサイトのデータを消去"
+  },
+  "description": {
+    "message": "1つのサイトのCookie、キャッシュ、ストレージ、履歴を2クリックで消去します。"
+  },
+  "title": {
+    "message": "このサイトを消去"
+  },
+  "cookies": {
+    "message": "Cookie"
+  },
+  "cookiesHint": {
+    "message": "サブドメインを含むドメイン全体からログアウトします"
+  },
+  "storage": {
+    "message": "サイトデータ"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "キャッシュ"
+  },
+  "cacheHint": {
+    "message": "保存された画像とファイル"
+  },
+  "history": {
+    "message": "履歴"
+  },
+  "historyHint": {
+    "message": "履歴内のページ数: $1"
+  },
+  "clear": {
+    "message": "データを消去"
+  },
+  "confirm": {
+    "message": "確認: 元に戻せません"
+  },
+  "working": {
+    "message": "消去中…"
+  },
+  "done": {
+    "message": "消去しました。タブを再読み込みしました。"
+  },
+  "failed": {
+    "message": "失敗しました: $1"
+  },
+  "noSite": {
+    "message": "このページには消去するものがありません"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Unvisitで消去したことはありません"
+  },
+  "lastCleared": {
+    "message": "前回の消去: $1 · $2回"
+  },
+  "showCookies": {
+    "message": "件数を表示"
+  }
+}

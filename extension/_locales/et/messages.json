@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: kustuta ühe saidi andmed"
+  },
+  "description": {
+    "message": "Kustuta ühe saidi küpsised, vahemälu, salvestusruum ja ajalugu kahe klõpsuga."
+  },
+  "title": {
+    "message": "Puhasta see sait"
+  },
+  "cookies": {
+    "message": "Küpsised"
+  },
+  "cookiesHint": {
+    "message": "Logib sind välja kogu domeenist, ka alamdomeenidest"
+  },
+  "storage": {
+    "message": "Saidi andmed"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Vahemälu"
+  },
+  "cacheHint": {
+    "message": "Salvestatud pildid ja failid"
+  },
+  "history": {
+    "message": "Ajalugu"
+  },
+  "historyHint": {
+    "message": "Lehti ajaloos: $1"
+  },
+  "clear": {
+    "message": "Kustuta andmed"
+  },
+  "confirm": {
+    "message": "Kinnita: tagasi võtta ei saa"
+  },
+  "working": {
+    "message": "Kustutamine…"
+  },
+  "done": {
+    "message": "Kustutatud. Vahekaart laaditi uuesti."
+  },
+  "failed": {
+    "message": "Ebaõnnestus: $1"
+  },
+  "noSite": {
+    "message": "Sellel lehel pole midagi kustutada"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Unvisitiga pole veel puhastatud"
+  },
+  "lastCleared": {
+    "message": "Viimati puhastatud $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Näita arvu"
+  }
+}

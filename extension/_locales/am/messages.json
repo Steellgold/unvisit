@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit፦ የአንድ ጣቢያ ውሂብ ያጽዱ"
+  },
+  "description": {
+    "message": "የአንድ ጣቢያ ኩኪዎችን፣ መሸጎጫን፣ ማከማቻን እና ታሪክን በሁለት ጠቅታዎች ያጽዱ።"
+  },
+  "title": {
+    "message": "ይህን ጣቢያ አጽዳ"
+  },
+  "cookies": {
+    "message": "ኩኪዎች"
+  },
+  "cookiesHint": {
+    "message": "ንዑስ ጎራዎችን ጨምሮ ከመላው ጎራ ያስወጣዎታል"
+  },
+  "storage": {
+    "message": "የጣቢያ ውሂብ"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "መሸጎጫ"
+  },
+  "cacheHint": {
+    "message": "የተቀመጡ ምስሎች እና ፋይሎች"
+  },
+  "history": {
+    "message": "ታሪክ"
+  },
+  "historyHint": {
+    "message": "በታሪክ ውስጥ ያሉ ገጾች፦ $1"
+  },
+  "clear": {
+    "message": "ውሂብ አጽዳ"
+  },
+  "confirm": {
+    "message": "አረጋግጥ፦ መመለስ አይቻልም"
+  },
+  "working": {
+    "message": "በማጽዳት ላይ…"
+  },
+  "done": {
+    "message": "ጸድቷል። ትሩ እንደገና ተጭኗል።"
+  },
+  "failed": {
+    "message": "አልተሳካም፦ $1"
+  },
+  "noSite": {
+    "message": "በዚህ ገጽ ላይ የሚጸዳ ነገር የለም"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "በUnvisit ጸድቶ አያውቅም"
+  },
+  "lastCleared": {
+    "message": "መጨረሻ የጸዳው $1 · $2×"
+  },
+  "showCookies": {
+    "message": "ብዛቱን አሳይ"
+  }
+}

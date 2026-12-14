@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: egy webhely adatainak törlése"
+  },
+  "description": {
+    "message": "Egy webhely sütijeinek, gyorsítótárának, tárhelyének és előzményeinek törlése két kattintással."
+  },
+  "title": {
+    "message": "Webhely törlése"
+  },
+  "cookies": {
+    "message": "Sütik"
+  },
+  "cookiesHint": {
+    "message": "Kijelentkeztet a teljes domainről, az aldomaineket is beleértve"
+  },
+  "storage": {
+    "message": "Webhelyadatok"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Gyorsítótár"
+  },
+  "cacheHint": {
+    "message": "Mentett képek és fájlok"
+  },
+  "history": {
+    "message": "Előzmények"
+  },
+  "historyHint": {
+    "message": "Oldalak az előzményekben: $1"
+  },
+  "clear": {
+    "message": "Adatok törlése"
+  },
+  "confirm": {
+    "message": "Megerősítés: nem vonható vissza"
+  },
+  "working": {
+    "message": "Törlés…"
+  },
+  "done": {
+    "message": "Törölve. A lap újratöltődött."
+  },
+  "failed": {
+    "message": "Nem sikerült: $1"
+  },
+  "noSite": {
+    "message": "Ezen az oldalon nincs mit törölni"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Még nem törölted az Unvisittel"
+  },
+  "lastCleared": {
+    "message": "Utoljára törölve: $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Darabszám mutatása"
+  }
+}

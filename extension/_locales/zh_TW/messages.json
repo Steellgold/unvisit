@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit：清除單一網站的資料"
+  },
+  "description": {
+    "message": "按兩下即可清除單一網站的 Cookie、快取、儲存資料和瀏覽記錄。"
+  },
+  "title": {
+    "message": "清除這個網站"
+  },
+  "cookies": {
+    "message": "Cookie"
+  },
+  "cookiesHint": {
+    "message": "登出整個網域，包括子網域"
+  },
+  "storage": {
+    "message": "網站資料"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "快取"
+  },
+  "cacheHint": {
+    "message": "儲存的圖片和檔案"
+  },
+  "history": {
+    "message": "瀏覽記錄"
+  },
+  "historyHint": {
+    "message": "瀏覽記錄中的網頁數：$1"
+  },
+  "clear": {
+    "message": "清除資料"
+  },
+  "confirm": {
+    "message": "確認：無法復原"
+  },
+  "working": {
+    "message": "清除中…"
+  },
+  "done": {
+    "message": "已清除，分頁已重新載入。"
+  },
+  "failed": {
+    "message": "失敗：$1"
+  },
+  "noSite": {
+    "message": "這個頁面沒有可清除的內容"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "尚未用 Unvisit 清除過"
+  },
+  "lastCleared": {
+    "message": "上次清除：$1 · $2 次"
+  },
+  "showCookies": {
+    "message": "查看數量"
+  }
+}

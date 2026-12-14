@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: futa data ya tovuti moja"
+  },
+  "description": {
+    "message": "Futa vidakuzi, akiba, hifadhi na historia ya tovuti moja kwa mibofyo miwili."
+  },
+  "title": {
+    "message": "Futa tovuti hii"
+  },
+  "cookies": {
+    "message": "Vidakuzi"
+  },
+  "cookiesHint": {
+    "message": "Inakuondoa kwenye kikoa chote, pamoja na vikoa vidogo"
+  },
+  "storage": {
+    "message": "Data ya tovuti"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Akiba"
+  },
+  "cacheHint": {
+    "message": "Picha na faili zilizohifadhiwa"
+  },
+  "history": {
+    "message": "Historia"
+  },
+  "historyHint": {
+    "message": "Kurasa katika historia: $1"
+  },
+  "clear": {
+    "message": "Futa data"
+  },
+  "confirm": {
+    "message": "Thibitisha: haiwezi kutenduliwa"
+  },
+  "working": {
+    "message": "Inafuta…"
+  },
+  "done": {
+    "message": "Imefutwa. Kichupo kimepakiwa upya."
+  },
+  "failed": {
+    "message": "Imeshindikana: $1"
+  },
+  "noSite": {
+    "message": "Hakuna cha kufuta kwenye ukurasa huu"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Haijawahi kufutwa kwa Unvisit"
+  },
+  "lastCleared": {
+    "message": "Mara ya mwisho kufutwa $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Onyesha idadi"
+  }
+}

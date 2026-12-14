@@ -1,0 +1,332 @@
+{
+  "am": {
+    "description": "የአንድ ጣቢያ ኩኪዎችን፣ የጣቢያ ውሂብን እና ታሪክን በሁለት ጠቅታዎች ያጽዱ።",
+    "cookiesHint": "ከዚህ ጣቢያ ያስወጣዎታል",
+    "storageHint": "የተከፈተው ገጽ ብቻ። ሌሎች ንዑስ ጎራዎች ውሂባቸውን ሊይዙ ይችላሉ",
+    "cacheHint": "ገጹን ያለ መሸጎጫ እንደገና ይጭናል (Firefox በጣቢያ መሰረዝ አይችልም)"
+  },
+  "ar": {
+    "description": "امسح ملفات تعريف الارتباط وبيانات الموقع والسجل لموقع واحد بنقرتين.",
+    "cookiesHint": "يسجّل خروجك من هذا الموقع",
+    "storageHint": "للصفحة المفتوحة. قد تحتفظ النطاقات الفرعية الأخرى ببياناتها",
+    "cacheHint": "يعيد تحميل الصفحة بدونها (لا يستطيع Firefox حذفها لكل موقع)"
+  },
+  "bg": {
+    "description": "Изтрийте бисквитките, данните и историята само на един сайт с две щраквания.",
+    "cookiesHint": "Излизате от профила си в този сайт",
+    "storageHint": "Само на отворената страница. Другите поддомейни може да запазят своите",
+    "cacheHint": "Презарежда страницата без него (Firefox не може да го изтрие по сайт)"
+  },
+  "bn": {
+    "description": "দুই ক্লিকেই একটি সাইটের কুকি, সাইট ডেটা ও ইতিহাস মুছে ফেলুন।",
+    "cookiesHint": "এই সাইট থেকে আপনাকে সাইন আউট করে",
+    "storageHint": "খোলা পেজের ডেটা। অন্য সাবডোমেইনের ডেটা থেকে যেতে পারে",
+    "cacheHint": "ক্যাশে ছাড়া পেজ পুনরায় লোড করে (Firefox সাইট অনুযায়ী মুছতে পারে না)"
+  },
+  "ca": {
+    "description": "Esborra les galetes, les dades i l’historial d’un sol lloc amb dos clics.",
+    "cookiesHint": "Et tanca la sessió en aquest lloc",
+    "storageHint": "De la pàgina oberta. Altres subdominis poden conservar les seves",
+    "cacheHint": "Torna a carregar la pàgina sense ella (Firefox no la pot esborrar per lloc)"
+  },
+  "cs": {
+    "description": "Vymažte soubory cookie, data a historii jediného webu dvěma kliknutími.",
+    "cookiesHint": "Odhlásí vás z tohoto webu",
+    "storageHint": "Z otevřené stránky. Ostatní subdomény si mohou svá data ponechat",
+    "cacheHint": "Znovu načte stránku bez ní (Firefox ji pro jeden web smazat neumí)"
+  },
+  "da": {
+    "description": "Slet cookies, webstedsdata og historik for et enkelt websted med to klik.",
+    "cookiesHint": "Logger dig ud af dette websted",
+    "storageHint": "Fra den åbne side. Andre underdomæner kan beholde deres",
+    "cacheHint": "Genindlæser siden uden den (Firefox kan ikke slette den pr. websted)"
+  },
+  "de": {
+    "description": "Cookies, Websitedaten und Verlauf einer einzelnen Website mit zwei Klicks löschen.",
+    "cookiesHint": "Meldet dich von dieser Website ab",
+    "storageHint": "Nur die geöffnete Seite. Andere Subdomains behalten ihre ggf.",
+    "cacheHint": "Lädt die Seite ohne Cache neu (Firefox kann ihn nicht pro Website löschen)"
+  },
+  "el": {
+    "description": "Διαγράψτε cookies, δεδομένα και ιστορικό ενός ιστότοπου με δύο κλικ.",
+    "cookiesHint": "Σας αποσυνδέει από αυτόν τον ιστότοπο",
+    "storageHint": "Της ανοιχτής σελίδας. Άλλοι υποτομείς μπορεί να κρατήσουν τα δικά τους",
+    "cacheHint": "Φορτώνει ξανά τη σελίδα χωρίς αυτήν (το Firefox δεν τη διαγράφει ανά ιστότοπο)"
+  },
+  "en": {
+    "description": "Wipe the cookies, site data and history of a single site, in two clicks.",
+    "cookiesHint": "Signs you out of this site",
+    "storageHint": "Of the open page. Other subdomains may keep theirs",
+    "cacheHint": "Reloads the page without it (Firefox cannot delete it per site)"
+  },
+  "en_AU": {
+    "description": "Wipe the cookies, site data and history of a single site, in two clicks.",
+    "cookiesHint": "Signs you out of this site",
+    "storageHint": "Of the open page. Other subdomains may keep theirs",
+    "cacheHint": "Reloads the page without it (Firefox cannot delete it per site)"
+  },
+  "en_GB": {
+    "description": "Wipe the cookies, site data and history of a single site, in two clicks.",
+    "cookiesHint": "Signs you out of this site",
+    "storageHint": "Of the open page. Other subdomains may keep theirs",
+    "cacheHint": "Reloads the page without it (Firefox cannot delete it per site)"
+  },
+  "en_US": {
+    "description": "Wipe the cookies, site data and history of a single site, in two clicks.",
+    "cookiesHint": "Signs you out of this site",
+    "storageHint": "Of the open page. Other subdomains may keep theirs",
+    "cacheHint": "Reloads the page without it (Firefox cannot delete it per site)"
+  },
+  "es": {
+    "description": "Borra las cookies, los datos y el historial de un solo sitio en dos clics.",
+    "cookiesHint": "Cierra tu sesión en este sitio",
+    "storageHint": "De la página abierta. Otros subdominios pueden conservar los suyos",
+    "cacheHint": "Recarga la página sin ella (Firefox no puede borrarla por sitio)"
+  },
+  "es_419": {
+    "description": "Borra las cookies, los datos y el historial de un solo sitio con dos clics.",
+    "cookiesHint": "Cierra tu sesión en este sitio",
+    "storageHint": "De la página abierta. Otros subdominios pueden conservar los suyos",
+    "cacheHint": "Vuelve a cargar la página sin ella (Firefox no puede borrarla por sitio)"
+  },
+  "et": {
+    "description": "Kustuta ühe saidi küpsised, andmed ja ajalugu kahe klõpsuga.",
+    "cookiesHint": "Logib sind sellelt saidilt välja",
+    "storageHint": "Avatud lehe andmed. Teised alamdomeenid võivad omad alles jätta",
+    "cacheHint": "Laadib lehe uuesti ilma selleta (Firefox ei saa seda saidi kaupa kustutada)"
+  },
+  "fa": {
+    "description": "کوکی‌ها، داده‌ها و تاریخچه یک سایت را با دو کلیک پاک کنید.",
+    "cookiesHint": "شما را از این سایت خارج می‌کند",
+    "storageHint": "برای صفحه باز. زیردامنه‌های دیگر ممکن است داده‌های خود را نگه دارند",
+    "cacheHint": "صفحه را بدون آن دوباره بارگیری می‌کند (Firefox نمی‌تواند آن را برای هر سایت حذف کند)"
+  },
+  "fi": {
+    "description": "Poista yhden sivuston evästeet, tiedot ja historia kahdella napsautuksella.",
+    "cookiesHint": "Kirjaa sinut ulos tältä sivustolta",
+    "storageHint": "Avoimelta sivulta. Muut aliverkkotunnukset voivat säilyttää omansa",
+    "cacheHint": "Lataa sivun uudelleen ilman sitä (Firefox ei voi poistaa sitä sivustokohtaisesti)"
+  },
+  "fil": {
+    "description": "Burahin ang cookies, data at history ng iisang site sa dalawang click.",
+    "cookiesHint": "Isa-sign out ka sa site na ito",
+    "storageHint": "Sa bukas na page. Maaaring manatili ang sa ibang subdomain",
+    "cacheHint": "Nire-reload ang page nang wala ito (hindi ito mabubura ng Firefox kada site)"
+  },
+  "fr": {
+    "description": "Efface les cookies, les données et l’historique d’un seul site, en deux clics.",
+    "cookiesHint": "Vous déconnecte de ce site",
+    "storageHint": "De la page ouverte. D’autres sous-domaines peuvent garder les leurs",
+    "cacheHint": "Recharge la page sans lui (Firefox ne peut pas le supprimer par site)"
+  },
+  "gu": {
+    "description": "બે ક્લિકમાં એક સાઇટની કુકી, સાઇટ ડેટા અને ઇતિહાસ સાફ કરો.",
+    "cookiesHint": "આ સાઇટમાંથી તમને સાઇન આઉટ કરે છે",
+    "storageHint": "ખુલ્લા પેજનો. અન્ય સબડોમેન પોતાનો ડેટા રાખી શકે છે",
+    "cacheHint": "કૅશ વિના પેજ ફરી લોડ કરે છે (Firefox તેને સાઇટ દીઠ કાઢી શકતું નથી)"
+  },
+  "he": {
+    "description": "מחיקת עוגיות, נתונים והיסטוריה של אתר אחד בשתי לחיצות.",
+    "cookiesHint": "מנתק אותך מהאתר הזה",
+    "storageHint": "של הדף הפתוח. תת-דומיינים אחרים עשויים לשמור את שלהם",
+    "cacheHint": "טוען את הדף מחדש בלעדיו (Firefox לא יכול למחוק אותו לפי אתר)"
+  },
+  "hi": {
+    "description": "दो क्लिक में एक साइट की कुकी, साइट डेटा और इतिहास मिटाएँ।",
+    "cookiesHint": "आपको इस साइट से साइन आउट करता है",
+    "storageHint": "खुले पेज का। दूसरे सबडोमेन अपना डेटा रख सकते हैं",
+    "cacheHint": "कैश के बिना पेज फिर लोड करता है (Firefox इसे साइट के हिसाब से नहीं मिटा सकता)"
+  },
+  "hr": {
+    "description": "Izbrišite kolačiće, podatke i povijest jedne web-lokacije u dva klika.",
+    "cookiesHint": "Odjavljuje vas s ove web-lokacije",
+    "storageHint": "Za otvorenu stranicu. Druge poddomene mogu zadržati svoje",
+    "cacheHint": "Ponovno učitava stranicu bez nje (Firefox je ne može brisati po lokaciji)"
+  },
+  "hu": {
+    "description": "Egy webhely sütijeinek, adatainak és előzményeinek törlése két kattintással.",
+    "cookiesHint": "Kijelentkeztet erről a webhelyről",
+    "storageHint": "A megnyitott oldalé. A többi aldomain megtarthatja a sajátját",
+    "cacheHint": "Nélküle tölti újra az oldalt (a Firefox nem tudja webhelyenként törölni)"
+  },
+  "id": {
+    "description": "Hapus cookie, data situs, dan riwayat satu situs saja dalam dua klik.",
+    "cookiesHint": "Mengeluarkan Anda dari situs ini",
+    "storageHint": "Dari halaman yang terbuka. Subdomain lain mungkin menyimpan miliknya",
+    "cacheHint": "Memuat ulang halaman tanpa cache (Firefox tidak bisa menghapusnya per situs)"
+  },
+  "it": {
+    "description": "Cancella cookie, dati e cronologia di un solo sito con due clic.",
+    "cookiesHint": "Ti disconnette da questo sito",
+    "storageHint": "Della pagina aperta. Altri sottodomini possono conservare i loro",
+    "cacheHint": "Ricarica la pagina senza (Firefox non può eliminarla per singolo sito)"
+  },
+  "ja": {
+    "description": "1つのサイトのCookie、サイトデータ、履歴を2クリックで消去します。",
+    "cookiesHint": "このサイトからログアウトします",
+    "storageHint": "開いているページが対象。他のサブドメインには残ることがあります",
+    "cacheHint": "キャッシュを使わず再読み込みします（Firefoxはサイト単位で削除できません）"
+  },
+  "kn": {
+    "description": "ಒಂದು ಸೈಟ್‌ನ ಕುಕೀಗಳು, ಸೈಟ್ ಡೇಟಾ ಮತ್ತು ಇತಿಹಾಸವನ್ನು ಎರಡು ಕ್ಲಿಕ್‌ಗಳಲ್ಲಿ ಅಳಿಸಿ.",
+    "cookiesHint": "ಈ ಸೈಟ್‌ನಿಂದ ನಿಮ್ಮನ್ನು ಸೈನ್ ಔಟ್ ಮಾಡುತ್ತದೆ",
+    "storageHint": "ತೆರೆದ ಪುಟದ್ದು. ಇತರ ಉಪಡೊಮೇನ್‌ಗಳು ತಮ್ಮದನ್ನು ಉಳಿಸಿಕೊಳ್ಳಬಹುದು",
+    "cacheHint": "ಕ್ಯಾಶ್ ಇಲ್ಲದೆ ಪುಟ ಮರುಲೋಡ್ ಮಾಡುತ್ತದೆ (Firefox ಸೈಟ್‌ವಾರು ಅಳಿಸಲಾರದು)"
+  },
+  "ko": {
+    "description": "한 사이트의 쿠키, 사이트 데이터, 방문 기록을 두 번의 클릭으로 삭제하세요.",
+    "cookiesHint": "이 사이트에서 로그아웃됩니다",
+    "storageHint": "열린 페이지 기준. 다른 하위 도메인에는 남을 수 있습니다",
+    "cacheHint": "캐시 없이 페이지를 새로고침합니다(Firefox는 사이트별 삭제 불가)"
+  },
+  "lt": {
+    "description": "Dviem paspaudimais ištrinkite vienos svetainės slapukus, duomenis ir istoriją.",
+    "cookiesHint": "Atjungia nuo šios svetainės",
+    "storageHint": "Atidaryto puslapio. Kiti subdomenai gali išsaugoti savus",
+    "cacheHint": "Įkelia puslapį be jo („Firefox“ negali ištrinti vienai svetainei)"
+  },
+  "lv": {
+    "description": "Ar diviem klikšķiem dzēsiet vienas vietnes sīkfailus, datus un vēsturi.",
+    "cookiesHint": "Atsakās no šīs vietnes",
+    "storageHint": "Atvērtās lapas dati. Citi apakšdomēni var paturēt savus",
+    "cacheHint": "Pārlādē lapu bez tās (Firefox nevar to dzēst atsevišķai vietnei)"
+  },
+  "ml": {
+    "description": "ഒരു സൈറ്റിന്റെ കുക്കികളും സൈറ്റ് ഡാറ്റയും ചരിത്രവും രണ്ട് ക്ലിക്കിൽ മായ്ക്കുക.",
+    "cookiesHint": "ഈ സൈറ്റിൽ നിന്ന് സൈൻ ഔട്ട് ചെയ്യും",
+    "storageHint": "തുറന്ന പേജിന്റേത്. മറ്റ് സബ്‌ഡൊമെയ്‌നുകളിൽ ശേഷിച്ചേക്കാം",
+    "cacheHint": "കാഷെ ഇല്ലാതെ പേജ് വീണ്ടും ലോഡ് ചെയ്യും (Firefox-ന് സൈറ്റ് തിരിച്ച് മായ്ക്കാനാവില്ല)"
+  },
+  "mr": {
+    "description": "दोन क्लिकमध्ये एका साइटच्या कुकीज, साइट डेटा आणि इतिहास हटवा.",
+    "cookiesHint": "तुम्हाला या साइटमधून साइन आउट करते",
+    "storageHint": "उघड्या पेजचा. इतर सबडोमेन त्यांचा डेटा ठेवू शकतात",
+    "cacheHint": "कॅशेशिवाय पेज पुन्हा लोड करते (Firefox साइटनुसार हटवू शकत नाही)"
+  },
+  "ms": {
+    "description": "Padam kuki, data tapak dan sejarah satu tapak sahaja dengan dua klik.",
+    "cookiesHint": "Melog keluar anda daripada tapak ini",
+    "storageHint": "Daripada halaman terbuka. Subdomain lain mungkin menyimpan miliknya",
+    "cacheHint": "Memuat semula halaman tanpanya (Firefox tidak boleh memadamnya ikut tapak)"
+  },
+  "nl": {
+    "description": "Wis cookies, sitegegevens en geschiedenis van één site met twee klikken.",
+    "cookiesHint": "Logt je uit op deze site",
+    "storageHint": "Van de geopende pagina. Andere subdomeinen houden die mogelijk",
+    "cacheHint": "Herlaadt de pagina zonder (Firefox kan de cache niet per site wissen)"
+  },
+  "no": {
+    "description": "Slett informasjonskapsler, nettstedsdata og logg for ett nettsted med to klikk.",
+    "cookiesHint": "Logger deg ut av dette nettstedet",
+    "storageHint": "Fra den åpne siden. Andre underdomener kan beholde sine",
+    "cacheHint": "Laster siden på nytt uten den (Firefox kan ikke slette den per nettsted)"
+  },
+  "pl": {
+    "description": "Usuń pliki cookie, dane i historię jednej witryny dwoma kliknięciami.",
+    "cookiesHint": "Wylogowuje z tej witryny",
+    "storageHint": "Z otwartej strony. Inne subdomeny mogą zachować swoje",
+    "cacheHint": "Odświeża stronę z jej pominięciem (Firefox nie usuwa jej dla jednej witryny)"
+  },
+  "pt_BR": {
+    "description": "Apague cookies, dados e histórico de um único site com dois cliques.",
+    "cookiesHint": "Encerra sua sessão neste site",
+    "storageHint": "Da página aberta. Outros subdomínios podem manter os deles",
+    "cacheHint": "Recarrega a página sem ele (o Firefox não apaga o cache por site)"
+  },
+  "pt_PT": {
+    "description": "Apague cookies, dados e histórico de um único site com dois cliques.",
+    "cookiesHint": "Termina a sessão neste site",
+    "storageHint": "Da página aberta. Outros subdomínios podem manter os seus",
+    "cacheHint": "Recarrega a página sem ela (o Firefox não apaga a cache por site)"
+  },
+  "ro": {
+    "description": "Șterge cookie-urile, datele și istoricul unui singur site din două clicuri.",
+    "cookiesHint": "Te deconectează de la acest site",
+    "storageHint": "Ale paginii deschise. Alte subdomenii le pot păstra pe ale lor",
+    "cacheHint": "Reîncarcă pagina fără ea (Firefox nu o poate șterge pe site)"
+  },
+  "ru": {
+    "description": "Удалите cookie, данные и историю одного сайта двумя щелчками.",
+    "cookiesHint": "Выход из этого сайта",
+    "storageHint": "Открытой страницы. Другие поддомены могут сохранить свои",
+    "cacheHint": "Перезагружает страницу без него (Firefox не удаляет кеш по сайтам)"
+  },
+  "sk": {
+    "description": "Vymažte súbory cookie, údaje a históriu jedného webu dvoma kliknutiami.",
+    "cookiesHint": "Odhlási vás z tohto webu",
+    "storageHint": "Z otvorenej stránky. Iné subdomény si môžu svoje ponechať",
+    "cacheHint": "Znova načíta stránku bez nej (Firefox ju pre jeden web nevie vymazať)"
+  },
+  "sl": {
+    "description": "Z dvema klikoma izbrišite piškotke, podatke in zgodovino enega spletnega mesta.",
+    "cookiesHint": "Odjavi vas s tega mesta",
+    "storageHint": "Za odprto stran. Druge poddomene lahko obdržijo svoje",
+    "cacheHint": "Stran znova naloži brez njega (Firefox ga ne more izbrisati za eno mesto)"
+  },
+  "sr": {
+    "description": "Обришите колачиће, податке и историју једног сајта у два клика.",
+    "cookiesHint": "Одјављује вас са овог сајта",
+    "storageHint": "За отворену страницу. Други поддомени могу задржати своје",
+    "cacheHint": "Поново учитава страницу без њега (Firefox га не брише по сајту)"
+  },
+  "sv": {
+    "description": "Radera kakor, webbplatsdata och historik för en enda webbplats med två klick.",
+    "cookiesHint": "Loggar ut dig från den här webbplatsen",
+    "storageHint": "Från den öppna sidan. Andra underdomäner kan behålla sina",
+    "cacheHint": "Läser in sidan utan den (Firefox kan inte radera den per webbplats)"
+  },
+  "sw": {
+    "description": "Futa vidakuzi, data na historia ya tovuti moja kwa mibofyo miwili.",
+    "cookiesHint": "Inakuondoa kwenye tovuti hii",
+    "storageHint": "Ya ukurasa uliofunguliwa. Vikoa vidogo vingine huenda vikabaki nayo",
+    "cacheHint": "Inapakia ukurasa upya bila akiba (Firefox haiwezi kuifuta kwa kila tovuti)"
+  },
+  "ta": {
+    "description": "ஒரே தளத்தின் குக்கீகள், தளத் தரவு, வரலாற்றை இரண்டு கிளிக்கில் அழிக்கவும்.",
+    "cookiesHint": "இந்தத் தளத்திலிருந்து வெளியேற்றும்",
+    "storageHint": "திறந்த பக்கத்தினுடையது. பிற துணை டொமைன்களில் இருக்கக்கூடும்",
+    "cacheHint": "இது இல்லாமல் பக்கத்தை மீண்டும் ஏற்றும் (Firefox தளவாரியாக அழிக்க முடியாது)"
+  },
+  "te": {
+    "description": "ఒక్క సైట్ కుక్కీలు, సైట్ డేటా, చరిత్రను రెండు క్లిక్‌లలో తొలగించండి.",
+    "cookiesHint": "ఈ సైట్ నుండి సైన్ అవుట్ చేస్తుంది",
+    "storageHint": "తెరిచిన పేజీది. ఇతర సబ్‌డొమైన్‌లలో మిగలవచ్చు",
+    "cacheHint": "కాష్ లేకుండా పేజీని మళ్లీ లోడ్ చేస్తుంది (Firefox సైట్ వారీగా తొలగించలేదు)"
+  },
+  "th": {
+    "description": "ล้างคุกกี้ ข้อมูลเว็บไซต์ และประวัติของเว็บไซต์เดียวด้วยสองคลิก",
+    "cookiesHint": "ออกจากระบบของเว็บไซต์นี้",
+    "storageHint": "ของหน้าที่เปิดอยู่ โดเมนย่อยอื่นอาจยังเก็บไว้",
+    "cacheHint": "โหลดหน้าใหม่โดยไม่ใช้แคช (Firefox ลบแยกตามเว็บไซต์ไม่ได้)"
+  },
+  "tr": {
+    "description": "Tek bir sitenin çerezlerini, verilerini ve geçmişini iki tıkla silin.",
+    "cookiesHint": "Bu sitede oturumunuzu kapatır",
+    "storageHint": "Açık sayfaya ait. Diğer alt alan adlarında kalabilir",
+    "cacheHint": "Sayfayı önbelleksiz yeniden yükler (Firefox site bazında silemez)"
+  },
+  "uk": {
+    "description": "Видаліть файли cookie, дані та історію одного сайту двома клацаннями.",
+    "cookiesHint": "Вихід із цього сайту",
+    "storageHint": "Відкритої сторінки. Інші піддомени можуть зберегти свої",
+    "cacheHint": "Перезавантажує сторінку без нього (Firefox не видаляє кеш окремо для сайту)"
+  },
+  "vi": {
+    "description": "Xóa cookie, dữ liệu và lịch sử của riêng một trang web bằng hai cú nhấp.",
+    "cookiesHint": "Đăng xuất bạn khỏi trang web này",
+    "storageHint": "Của trang đang mở. Miền phụ khác có thể vẫn giữ dữ liệu",
+    "cacheHint": "Tải lại trang không dùng bộ nhớ đệm (Firefox không xóa được theo trang)"
+  },
+  "zh_CN": {
+    "description": "两次点击即可清除单个网站的 Cookie、网站数据和历史记录。",
+    "cookiesHint": "退出此网站的登录状态",
+    "storageHint": "仅限当前打开的页面，其他子域名可能保留数据",
+    "cacheHint": "不使用缓存重新加载页面（Firefox 无法按网站删除缓存）"
+  },
+  "zh_TW": {
+    "description": "按兩下即可清除單一網站的 Cookie、網站資料和瀏覽記錄。",
+    "cookiesHint": "登出這個網站",
+    "storageHint": "僅限目前開啟的頁面，其他子網域可能保留資料",
+    "cacheHint": "不使用快取重新載入頁面（Firefox 無法依網站刪除快取）"
+  }
+}

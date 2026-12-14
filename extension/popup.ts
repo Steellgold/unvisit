@@ -168,6 +168,8 @@ async function init() {
   }
 
   document.documentElement.lang = chrome.i18n.getUILanguage();
+  // Arabic, Persian and Hebrew read right to left.
+  document.documentElement.dir = chrome.i18n.getMessage('@@bidi_dir');
   for (const element of document.querySelectorAll<HTMLElement>('[data-i18n]')) element.textContent = t(element.dataset.i18n!);
   if (done) statusLine.textContent = t('done');
 

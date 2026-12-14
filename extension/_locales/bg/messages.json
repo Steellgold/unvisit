@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: изчистване на данните на сайт"
+  },
+  "description": {
+    "message": "Изтрийте бисквитките, кеша, хранилището и историята само на един сайт с две щраквания."
+  },
+  "title": {
+    "message": "Изчистване на този сайт"
+  },
+  "cookies": {
+    "message": "Бисквитки"
+  },
+  "cookiesHint": {
+    "message": "Излизате от профила си в целия домейн, включително поддомейните"
+  },
+  "storage": {
+    "message": "Данни на сайта"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Кеш"
+  },
+  "cacheHint": {
+    "message": "Запазени изображения и файлове"
+  },
+  "history": {
+    "message": "История"
+  },
+  "historyHint": {
+    "message": "Страници в историята: $1"
+  },
+  "clear": {
+    "message": "Изчистване на данните"
+  },
+  "confirm": {
+    "message": "Потвърдете: необратимо е"
+  },
+  "working": {
+    "message": "Изчистване…"
+  },
+  "done": {
+    "message": "Изчистено. Разделът е презареден."
+  },
+  "failed": {
+    "message": "Неуспешно: $1"
+  },
+  "noSite": {
+    "message": "На тази страница няма какво да се изчисти"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Не е изчистван с Unvisit"
+  },
+  "lastCleared": {
+    "message": "Последно изчистен $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Покажи броя"
+  }
+}

@@ -1,22 +1,11 @@
 // What differs in the Firefox build. Firefox cannot delete the HTTP cache of a single site.
-export const overrides = {
-  en: {
-    description: 'Wipe the cookies, site data and history of a single site, in two clicks.',
-    cookiesHint: 'Signs you out of this site',
-    storageHint: 'Of the open page. Other subdomains may keep theirs',
-    cacheHint: 'Reloads the page without it (Firefox cannot delete it per site)',
-  },
-  fr: {
-    description: 'Efface les cookies, les données et l’historique d’un seul site, en deux clics.',
-    cookiesHint: 'Vous déconnecte de ce site',
-    storageHint: 'De la page ouverte. D’autres sous-domaines peuvent garder les leurs',
-    cacheHint: 'Recharge la page sans lui (Firefox ne peut pas le supprimer par site)',
-  },
-};
+import translations from './firefox-messages.json' with { type: 'json' };
 
-export type Lang = keyof typeof overrides;
+export const overrides: Record<string, Record<string, string>> = translations;
+// The languages of the store screenshots.
+export type Lang = 'en' | 'fr';
 
-export function firefoxMessages(lang: Lang, messages: Record<string, { message: string }>) {
+export function firefoxMessages(lang: string, messages: Record<string, { message: string }>) {
   for (const [key, message] of Object.entries(overrides[lang])) messages[key] = { message };
   return messages;
 }

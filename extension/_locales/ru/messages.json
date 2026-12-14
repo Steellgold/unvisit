@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: очистка данных одного сайта"
+  },
+  "description": {
+    "message": "Удалите cookie, кеш, хранилище и историю одного сайта двумя щелчками."
+  },
+  "title": {
+    "message": "Очистить этот сайт"
+  },
+  "cookies": {
+    "message": "Файлы cookie"
+  },
+  "cookiesHint": {
+    "message": "Выход из всего домена, включая поддомены"
+  },
+  "storage": {
+    "message": "Данные сайта"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Кеш"
+  },
+  "cacheHint": {
+    "message": "Сохранённые изображения и файлы"
+  },
+  "history": {
+    "message": "История"
+  },
+  "historyHint": {
+    "message": "Страниц в истории: $1"
+  },
+  "clear": {
+    "message": "Удалить данные"
+  },
+  "confirm": {
+    "message": "Подтвердить: отменить нельзя"
+  },
+  "working": {
+    "message": "Удаление…"
+  },
+  "done": {
+    "message": "Удалено. Вкладка перезагружена."
+  },
+  "failed": {
+    "message": "Ошибка: $1"
+  },
+  "noSite": {
+    "message": "На этой странице нечего удалять"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Ещё не очищался с помощью Unvisit"
+  },
+  "lastCleared": {
+    "message": "Очищен $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Показать количество"
+  }
+}

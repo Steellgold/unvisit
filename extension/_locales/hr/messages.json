@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: brisanje podataka jednog weba"
+  },
+  "description": {
+    "message": "Izbrišite kolačiće, predmemoriju, pohranu i povijest jedne web-lokacije u dva klika."
+  },
+  "title": {
+    "message": "Očisti ovu web-lokaciju"
+  },
+  "cookies": {
+    "message": "Kolačići"
+  },
+  "cookiesHint": {
+    "message": "Odjavljuje vas s cijele domene, uključujući poddomene"
+  },
+  "storage": {
+    "message": "Podaci web-lokacije"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Predmemorija"
+  },
+  "cacheHint": {
+    "message": "Spremljene slike i datoteke"
+  },
+  "history": {
+    "message": "Povijest"
+  },
+  "historyHint": {
+    "message": "Stranica u povijesti: $1"
+  },
+  "clear": {
+    "message": "Izbriši podatke"
+  },
+  "confirm": {
+    "message": "Potvrdi: nema povratka"
+  },
+  "working": {
+    "message": "Brisanje…"
+  },
+  "done": {
+    "message": "Izbrisano. Kartica je ponovno učitana."
+  },
+  "failed": {
+    "message": "Nije uspjelo: $1"
+  },
+  "noSite": {
+    "message": "Na ovoj stranici nema se što izbrisati"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Još nije očišćeno pomoću Unvisita"
+  },
+  "lastCleared": {
+    "message": "Zadnje čišćenje $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Prikaži broj"
+  }
+}

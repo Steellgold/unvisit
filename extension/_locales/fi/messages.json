@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: tyhjennä yhden sivuston tiedot"
+  },
+  "description": {
+    "message": "Poista yhden sivuston evästeet, välimuisti, tallennustila ja historia kahdella napsautuksella."
+  },
+  "title": {
+    "message": "Tyhjennä tämä sivusto"
+  },
+  "cookies": {
+    "message": "Evästeet"
+  },
+  "cookiesHint": {
+    "message": "Kirjaa sinut ulos koko verkkotunnuksesta aliverkkotunnukset mukaan lukien"
+  },
+  "storage": {
+    "message": "Sivuston tiedot"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Välimuisti"
+  },
+  "cacheHint": {
+    "message": "Tallennetut kuvat ja tiedostot"
+  },
+  "history": {
+    "message": "Historia"
+  },
+  "historyHint": {
+    "message": "Sivuja historiassa: $1"
+  },
+  "clear": {
+    "message": "Tyhjennä tiedot"
+  },
+  "confirm": {
+    "message": "Vahvista: ei voi kumota"
+  },
+  "working": {
+    "message": "Tyhjennetään…"
+  },
+  "done": {
+    "message": "Tyhjennetty. Välilehti ladattiin uudelleen."
+  },
+  "failed": {
+    "message": "Epäonnistui: $1"
+  },
+  "noSite": {
+    "message": "Tällä sivulla ei ole tyhjennettävää"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Ei vielä tyhjennetty Unvisitilla"
+  },
+  "lastCleared": {
+    "message": "Tyhjennetty viimeksi $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Näytä määrä"
+  }
+}

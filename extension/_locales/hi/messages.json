@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: एक साइट का डेटा मिटाएँ"
+  },
+  "description": {
+    "message": "दो क्लिक में एक साइट की कुकी, कैश, स्टोरेज और इतिहास मिटाएँ।"
+  },
+  "title": {
+    "message": "यह साइट साफ़ करें"
+  },
+  "cookies": {
+    "message": "कुकी"
+  },
+  "cookiesHint": {
+    "message": "सबडोमेन समेत पूरे डोमेन से आपको साइन आउट करता है"
+  },
+  "storage": {
+    "message": "साइट डेटा"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "कैश"
+  },
+  "cacheHint": {
+    "message": "सेव की गई इमेज और फ़ाइलें"
+  },
+  "history": {
+    "message": "इतिहास"
+  },
+  "historyHint": {
+    "message": "इतिहास में पेज: $1"
+  },
+  "clear": {
+    "message": "डेटा मिटाएँ"
+  },
+  "confirm": {
+    "message": "पुष्टि करें: वापस नहीं होगा"
+  },
+  "working": {
+    "message": "मिटाया जा रहा है…"
+  },
+  "done": {
+    "message": "मिटा दिया गया। टैब फिर से लोड हुआ।"
+  },
+  "failed": {
+    "message": "विफल: $1"
+  },
+  "noSite": {
+    "message": "इस पेज पर मिटाने के लिए कुछ नहीं है"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Unvisit से कभी साफ़ नहीं किया गया"
+  },
+  "lastCleared": {
+    "message": "पिछली बार $1 साफ़ किया · $2×"
+  },
+  "showCookies": {
+    "message": "संख्या देखें"
+  }
+}

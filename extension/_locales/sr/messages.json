@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: брисање података једног сајта"
+  },
+  "description": {
+    "message": "Обришите колачиће, кеш, складиште и историју једног сајта у два клика."
+  },
+  "title": {
+    "message": "Очисти овај сајт"
+  },
+  "cookies": {
+    "message": "Колачићи"
+  },
+  "cookiesHint": {
+    "message": "Одјављује вас са целог домена, укључујући поддомене"
+  },
+  "storage": {
+    "message": "Подаци о сајту"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Кеш"
+  },
+  "cacheHint": {
+    "message": "Сачуване слике и датотеке"
+  },
+  "history": {
+    "message": "Историја"
+  },
+  "historyHint": {
+    "message": "Страница у историји: $1"
+  },
+  "clear": {
+    "message": "Обриши податке"
+  },
+  "confirm": {
+    "message": "Потврди: не може се опозвати"
+  },
+  "working": {
+    "message": "Брисање…"
+  },
+  "done": {
+    "message": "Обрисано. Картица је поново учитана."
+  },
+  "failed": {
+    "message": "Није успело: $1"
+  },
+  "noSite": {
+    "message": "На овој страници нема шта да се обрише"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Још није очишћено помоћу Unvisit-а"
+  },
+  "lastCleared": {
+    "message": "Последње чишћење $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Прикажи број"
+  }
+}

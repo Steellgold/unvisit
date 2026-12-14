@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: একটি সাইটের ডেটা মুছুন"
+  },
+  "description": {
+    "message": "দুই ক্লিকেই একটি সাইটের কুকি, ক্যাশে, স্টোরেজ ও ইতিহাস মুছে ফেলুন।"
+  },
+  "title": {
+    "message": "এই সাইটটি পরিষ্কার করুন"
+  },
+  "cookies": {
+    "message": "কুকি"
+  },
+  "cookiesHint": {
+    "message": "সাবডোমেইনসহ পুরো ডোমেইন থেকে আপনাকে সাইন আউট করে"
+  },
+  "storage": {
+    "message": "সাইটের ডেটা"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "ক্যাশে"
+  },
+  "cacheHint": {
+    "message": "সংরক্ষিত ছবি ও ফাইল"
+  },
+  "history": {
+    "message": "ইতিহাস"
+  },
+  "historyHint": {
+    "message": "ইতিহাসে থাকা পেজ: $1"
+  },
+  "clear": {
+    "message": "ডেটা মুছুন"
+  },
+  "confirm": {
+    "message": "নিশ্চিত করুন: ফেরানো যাবে না"
+  },
+  "working": {
+    "message": "মোছা হচ্ছে…"
+  },
+  "done": {
+    "message": "মোছা হয়েছে। ট্যাব পুনরায় লোড হয়েছে।"
+  },
+  "failed": {
+    "message": "ব্যর্থ: $1"
+  },
+  "noSite": {
+    "message": "এই পেজে মোছার মতো কিছু নেই"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Unvisit দিয়ে কখনো মোছা হয়নি"
+  },
+  "lastCleared": {
+    "message": "শেষবার মোছা হয়েছে $1 · $2×"
+  },
+  "showCookies": {
+    "message": "সংখ্যা দেখুন"
+  }
+}

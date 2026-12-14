@@ -14,8 +14,10 @@ type Shots = Record<Lang, Record<string, [copy: Copy, act: string]>>;
 const tmp = mkdtempSync(join(tmpdir(), 'unvisit-'));
 const icon = readFileSync('scripts/icon.svg', 'utf8');
 const out = 'store/chrome/images';
+// Screenshot titles of every language, kept with the other store texts.
+const titles: Record<string, [Copy, Copy]> = JSON.parse(readFileSync('store/chrome/listing.json', 'utf8'));
 const firefoxOut = 'store/firefox/images';
-for (const folder of [`${out}/screenshots-global`, `${out}/screenshots-en`, `${out}/screenshots-fr`, `${firefoxOut}/screenshots-en`, `${firefoxOut}/screenshots-fr`]) {
+for (const folder of [`${out}/screenshots-global`, ...Object.keys(titles).map((code) => `store/chrome/localized/${code}`), `${firefoxOut}/screenshots-en`, `${firefoxOut}/screenshots-fr`]) {
   mkdirSync(folder, { recursive: true });
 }
 
@@ -53,41 +55,40 @@ const base = (width: number, height: number, css: string, body: string) => `<!do
   .bar svg { width: 30px; height: 30px; padding: 2px; border: 2px solid #1f9d63; border-radius: 8px; }
   .skeleton { display: grid; gap: 16px; padding: 30px; }
   .skeleton s { height: 14px; border-radius: 6px; background: #f5f5f5; }
-  iframe { position: absolute; top: 58px; right: 10px; width: 322px; height: 460px; border: 1px solid #e5e5e5; border-radius: 14px; background: #fff; box-shadow: 0 16px 40px #00000026; }
+  iframe { position: absolute; top: 58px; right: 10px; width: 322px; height: 490px; border: 1px solid #e5e5e5; border-radius: 14px; background: #fff; box-shadow: 0 16px 40px #00000026; }
   ${css}
 </style>${body}`;
 
+const fit = `document.body.style.minHeight = '0'; document.body.style.zoom = Math.min(1, 488 / document.body.offsetHeight); document.body.style.minHeight = ''`;
+
 // A browser window with the real popup open in it. `act` drives the popup into the state to show.
-const browser = (lang: Lang, act = '', style = '', firefox = false) => `<div class="window" style="${style}">
+const browser = (lang: string, act = '', style = '', firefox = false) => `<div class="window" style="${style}">
   <div class="bar"><b></b><b></b><b></b><span>example.com</span>${icon}</div>
   <div class="skeleton"><s style="width:42%;height:28px"></s><s style="width:52%"></s><s style="width:46%"></s><s style="width:50%;height:220px"></s></div>
-  <iframe srcdoc="${escape(popup(lang, firefox) + (act && `<script>setTimeout(() => { ${act} }, 300)</script>`))}"></iframe>
+  <iframe srcdoc="${escape(popup(lang, firefox) + `<script>setTimeout(() => { ${act}; ${fit} }, 300)</script>`)}"></iframe>
 </div>`;
 
-const screenshot = (lang: Lang, [title, subtitle]: Copy, act: string) => base(1280, 800, `
-  header { height: 208px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+const screenshot = (lang: string, [title, subtitle]: Copy, act: string) => base(1280, 800, `
+  header { padding: 0 48px; height: 208px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
   h1 { font-size: 52px; }
   p { margin-top: 14px; font-size: 21px; }
   .stage { height: 592px; margin: 0 56px; border-bottom: 0; border-radius: 24px 24px 0 0; }`,
-`<header><h1>${title}</h1><p>${subtitle}</p></header>
+`<header lang="${lang.replace('_', '-')}" dir="${/^(ar|fa|he)$/.test(lang) ? 'rtl' : 'ltr'}"><h1>${title}</h1><p>${subtitle}</p></header>
 <div class="stage">${browser(lang, act, 'left:90px;right:90px;top:40px;bottom:0')}</div>`);
 
 const click = "document.getElementById('clear').click()";
-const shots: Shots = {
-  en: {
-    'screenshots-en/1-popup': [['Forget one site. Keep the rest.', 'Cookies, cache, storage and history of the site you are on.'], ''],
-    'screenshots-en/2-confirm': [['Nothing is deleted by accident.', 'A second click confirms, and only this site is cleared.'], click],
-    'screenshots-global/1-choose': [['Stay signed in if you like.', 'Untick what you want to keep. Your choice is remembered.'], "document.querySelector('[name=cookies]').checked = false"],
-    'screenshots-global/2-done': [['Start fresh.', 'The tab reloads as if it was your first visit.'], `${click}; ${click}`],
-  },
-  fr: {
-    'screenshots-fr/1-popup': [['Oubliez un site. Gardez le reste.', 'Cookies, cache, stockage et historique du site où vous êtes.'], ''],
-    'screenshots-fr/2-confirmation': [['Rien n’est effacé par erreur.', 'Un second clic confirme, et seul ce site est effacé.'], click],
-  },
-};
-for (const [lang, set] of Object.entries(shots) as [Lang, Shots[Lang]][]) {
-  for (const [file, [copy, act]] of Object.entries(set)) shoot(screenshot(lang, copy, act), 1280, 800, `${out}/${file}.png`);
+// The two screenshots of each language.
+for (const [code, [first, second]] of Object.entries(titles)) {
+  shoot(screenshot(code, first, ''), 1280, 800, `store/chrome/localized/${code}/1.png`);
+  shoot(screenshot(code, second, click), 1280, 800, `store/chrome/localized/${code}/2.png`);
 }
+
+// The global ones, shown whatever the language.
+const global: Record<string, [copy: Copy, act: string]> = {
+  '1-choose': [['Stay signed in if you like.', 'Untick what you want to keep. Your choice is remembered for each site.'], "document.querySelector('[name=cookies]').checked = false"],
+  '2-done': [['Start fresh.', 'The tab reloads as if it was your first visit.'], `${click}; ${click}`],
+};
+for (const [file, [copy, act]] of Object.entries(global)) shoot(screenshot('en', copy, act), 1280, 800, `${out}/screenshots-global/${file}.png`);
 
 shoot(base(440, 280, `
   body { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: linear-gradient(to top, #bdf0d2, #e4f9ec 40%, #fff); }

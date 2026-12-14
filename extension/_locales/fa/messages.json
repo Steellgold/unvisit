@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: پاک کردن داده‌های یک سایت"
+  },
+  "description": {
+    "message": "کوکی‌ها، حافظه پنهان، فضای ذخیره‌سازی و تاریخچه یک سایت را با دو کلیک پاک کنید."
+  },
+  "title": {
+    "message": "پاک کردن این سایت"
+  },
+  "cookies": {
+    "message": "کوکی‌ها"
+  },
+  "cookiesHint": {
+    "message": "شما را از کل دامنه و زیردامنه‌ها خارج می‌کند"
+  },
+  "storage": {
+    "message": "داده‌های سایت"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "حافظه پنهان"
+  },
+  "cacheHint": {
+    "message": "تصاویر و فایل‌های ذخیره‌شده"
+  },
+  "history": {
+    "message": "تاریخچه"
+  },
+  "historyHint": {
+    "message": "صفحه‌های موجود در تاریخچه: $1"
+  },
+  "clear": {
+    "message": "پاک کردن داده‌ها"
+  },
+  "confirm": {
+    "message": "تأیید: قابل بازگشت نیست"
+  },
+  "working": {
+    "message": "در حال پاک کردن…"
+  },
+  "done": {
+    "message": "پاک شد. زبانه دوباره بارگیری شد."
+  },
+  "failed": {
+    "message": "ناموفق: $1"
+  },
+  "noSite": {
+    "message": "در این صفحه چیزی برای پاک کردن نیست"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "هرگز با Unvisit پاک نشده است"
+  },
+  "lastCleared": {
+    "message": "آخرین پاک‌سازی $1 · ‏$2×"
+  },
+  "showCookies": {
+    "message": "نمایش تعداد"
+  }
+}

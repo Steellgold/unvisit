@@ -2,7 +2,7 @@
 import { execFileSync } from 'node:child_process';
 import { cpSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
-import { firefoxManifest, firefoxMessages, overrides, type Lang } from './firefox.ts';
+import { firefoxManifest, firefoxMessages, overrides } from './firefox.ts';
 
 const read = (file: string) => JSON.parse(readFileSync(file, 'utf8'));
 const write = (file: string, value: unknown) => writeFileSync(file, JSON.stringify(value, null, 2) + '\n');
@@ -18,7 +18,7 @@ export function buildChrome(target = 'build/chrome') {
 export function buildFirefox(target = 'build/firefox') {
   buildChrome(target);
   write(join(target, 'manifest.json'), firefoxManifest(read('extension/manifest.json')));
-  for (const lang of Object.keys(overrides) as Lang[]) {
+  for (const lang of Object.keys(overrides)) {
     const file = join(target, `_locales/${lang}/messages.json`);
     write(file, firefoxMessages(lang, read(file)));
   }

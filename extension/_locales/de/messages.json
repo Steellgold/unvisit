@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: Daten einer Website löschen"
+  },
+  "description": {
+    "message": "Cookies, Cache, Speicher und Verlauf einer einzelnen Website mit zwei Klicks löschen."
+  },
+  "title": {
+    "message": "Diese Website löschen"
+  },
+  "cookies": {
+    "message": "Cookies"
+  },
+  "cookiesHint": {
+    "message": "Meldet dich von der ganzen Domain ab, auch von Subdomains"
+  },
+  "storage": {
+    "message": "Websitedaten"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Cache"
+  },
+  "cacheHint": {
+    "message": "Gespeicherte Bilder und Dateien"
+  },
+  "history": {
+    "message": "Verlauf"
+  },
+  "historyHint": {
+    "message": "Seiten im Verlauf: $1"
+  },
+  "clear": {
+    "message": "Daten löschen"
+  },
+  "confirm": {
+    "message": "Bestätigen: unwiderruflich"
+  },
+  "working": {
+    "message": "Wird gelöscht…"
+  },
+  "done": {
+    "message": "Gelöscht. Tab neu geladen."
+  },
+  "failed": {
+    "message": "Fehlgeschlagen: $1"
+  },
+  "noSite": {
+    "message": "Auf dieser Seite gibt es nichts zu löschen"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Noch nie mit Unvisit gelöscht"
+  },
+  "lastCleared": {
+    "message": "Zuletzt gelöscht $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Anzahl anzeigen"
+  }
+}

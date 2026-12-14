@@ -4,6 +4,21 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 
+// Every language has the same messages with the same placeholders, within the store limits.
+const locales = path.join(import.meta.dirname, '../extension/_locales');
+const load = (code: string): Record<string, { message: string }> => JSON.parse(fs.readFileSync(path.join(locales, code, 'messages.json'), 'utf8'));
+const firefoxMessages = JSON.parse(fs.readFileSync(path.join(import.meta.dirname, '../scripts/firefox-messages.json'), 'utf8'));
+const placeholders = (text: string) => (text.match(/\$\d/g) ?? []).sort().join();
+const english = load('en');
+assert.deepStrictEqual(fs.readdirSync(locales).sort(), Object.keys(firefoxMessages).sort());
+for (const code of fs.readdirSync(locales)) {
+  const messages = load(code);
+  assert.deepStrictEqual(Object.keys(messages), Object.keys(english), code);
+  for (const [key, { message }] of Object.entries(messages)) assert.strictEqual(placeholders(message), placeholders(english[key].message), `${code} ${key}`);
+  for (const [key, limit] of [['name', 75], ['shortName', 12], ['description', 132]] as const) assert(messages[key].message.length <= limit, `${code} ${key} is too long`);
+  assert(firefoxMessages[code].description.length <= 132, `${code} Firefox description is too long`);
+}
+
 const calls: { deleted: string[]; origins?: string[]; types?: Record<string, boolean> } = { deleted: [] };
 const inputs = ['cookies', 'storage', 'cache', 'history'].map((name) => ({ name, checked: true }));
 const listeners: Record<string, (event: object) => unknown> = {};

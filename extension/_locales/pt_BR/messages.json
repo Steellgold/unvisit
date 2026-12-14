@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: limpe os dados de um site"
+  },
+  "description": {
+    "message": "Apague cookies, cache, armazenamento e histórico de um único site com dois cliques."
+  },
+  "title": {
+    "message": "Limpar este site"
+  },
+  "cookies": {
+    "message": "Cookies"
+  },
+  "cookiesHint": {
+    "message": "Encerra sua sessão em todo o domínio, inclusive subdomínios"
+  },
+  "storage": {
+    "message": "Dados do site"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Cache"
+  },
+  "cacheHint": {
+    "message": "Imagens e arquivos salvos"
+  },
+  "history": {
+    "message": "Histórico"
+  },
+  "historyHint": {
+    "message": "Páginas no histórico: $1"
+  },
+  "clear": {
+    "message": "Limpar dados"
+  },
+  "confirm": {
+    "message": "Confirmar: não dá para desfazer"
+  },
+  "working": {
+    "message": "Limpando…"
+  },
+  "done": {
+    "message": "Limpo. A guia foi recarregada."
+  },
+  "failed": {
+    "message": "Falhou: $1"
+  },
+  "noSite": {
+    "message": "Não há nada para limpar nesta página"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Nunca limpo com o Unvisit"
+  },
+  "lastCleared": {
+    "message": "Limpo $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Ver quantidade"
+  }
+}

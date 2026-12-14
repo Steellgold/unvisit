@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: borra los datos de un sitio"
+  },
+  "description": {
+    "message": "Borra las cookies, la caché, el almacenamiento y el historial de un solo sitio con dos clics."
+  },
+  "title": {
+    "message": "Limpiar este sitio"
+  },
+  "cookies": {
+    "message": "Cookies"
+  },
+  "cookiesHint": {
+    "message": "Cierra tu sesión en todo el dominio, incluidos los subdominios"
+  },
+  "storage": {
+    "message": "Datos del sitio"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Caché"
+  },
+  "cacheHint": {
+    "message": "Imágenes y archivos guardados"
+  },
+  "history": {
+    "message": "Historial"
+  },
+  "historyHint": {
+    "message": "Páginas en el historial: $1"
+  },
+  "clear": {
+    "message": "Borrar datos"
+  },
+  "confirm": {
+    "message": "Confirmar: no se puede deshacer"
+  },
+  "working": {
+    "message": "Borrando…"
+  },
+  "done": {
+    "message": "Listo. Se volvió a cargar la pestaña."
+  },
+  "failed": {
+    "message": "Falló: $1"
+  },
+  "noSite": {
+    "message": "No hay nada que borrar en esta página"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Nunca se limpió con Unvisit"
+  },
+  "lastCleared": {
+    "message": "Se limpió $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Ver cantidad"
+  }
+}

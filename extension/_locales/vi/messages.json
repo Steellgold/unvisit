@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: xóa dữ liệu của một trang web"
+  },
+  "description": {
+    "message": "Xóa cookie, bộ nhớ đệm, bộ nhớ và lịch sử của riêng một trang web bằng hai cú nhấp."
+  },
+  "title": {
+    "message": "Dọn trang web này"
+  },
+  "cookies": {
+    "message": "Cookie"
+  },
+  "cookiesHint": {
+    "message": "Đăng xuất bạn khỏi toàn bộ miền, kể cả miền phụ"
+  },
+  "storage": {
+    "message": "Dữ liệu trang web"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Bộ nhớ đệm"
+  },
+  "cacheHint": {
+    "message": "Hình ảnh và tệp đã lưu"
+  },
+  "history": {
+    "message": "Lịch sử"
+  },
+  "historyHint": {
+    "message": "Số trang trong lịch sử: $1"
+  },
+  "clear": {
+    "message": "Xóa dữ liệu"
+  },
+  "confirm": {
+    "message": "Xác nhận: không thể hoàn tác"
+  },
+  "working": {
+    "message": "Đang xóa…"
+  },
+  "done": {
+    "message": "Đã xóa. Đã tải lại thẻ."
+  },
+  "failed": {
+    "message": "Không thành công: $1"
+  },
+  "noSite": {
+    "message": "Không có gì để xóa trên trang này"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Chưa từng dọn bằng Unvisit"
+  },
+  "lastCleared": {
+    "message": "Dọn lần cuối $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Xem số lượng"
+  }
+}

@@ -2,13 +2,16 @@
 export type Sources = { html: string; css: string; shared: string; script: string };
 export type Messages = Record<string, { message: string }>;
 
-export function frame({ html, css, shared, script }: Sources, m: Messages, lang: string): string {
+export function frame({ html, css, shared, script }: Sources, messages: Messages, lang: string): string {
+  // What the real chrome.i18n also gives: the text direction, and a dash in the language code.
+  const code = lang.replace('_', '-');
+  const m = { ...messages, '@@bidi_dir': { message: /^(ar|fa|he)\b/.test(code) ? 'rtl' : 'ltr' } };
   const stub = `<style>body { min-height: 100vh; }</style>
   <script>
     const m = ${JSON.stringify(m)};
     let pages = Array.from({ length: 42 }, (_, i) => ({ url: 'https://example.com/' + i }));
     window.chrome = {
-      i18n: { getMessage: (k, a = []) => m[k].message.replace('$1', a[0]), getUILanguage: () => '${lang}' },
+      i18n: { getMessage: (k, a = []) => (m[k]?.message ?? '').replace('$1', a[0]), getUILanguage: () => '${code}' },
       tabs: { query: async () => [{ id: 1, url: 'https://www.example.com/' }] },
       storage: { local: { get: async () => ({}), set: async () => {} } },
       runtime: {

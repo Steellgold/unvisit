@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: 한 사이트의 데이터 삭제"
+  },
+  "description": {
+    "message": "한 사이트의 쿠키, 캐시, 저장소, 방문 기록을 두 번의 클릭으로 삭제하세요."
+  },
+  "title": {
+    "message": "이 사이트 지우기"
+  },
+  "cookies": {
+    "message": "쿠키"
+  },
+  "cookiesHint": {
+    "message": "하위 도메인을 포함한 전체 도메인에서 로그아웃됩니다"
+  },
+  "storage": {
+    "message": "사이트 데이터"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "캐시"
+  },
+  "cacheHint": {
+    "message": "저장된 이미지와 파일"
+  },
+  "history": {
+    "message": "방문 기록"
+  },
+  "historyHint": {
+    "message": "방문 기록의 페이지 수: $1"
+  },
+  "clear": {
+    "message": "데이터 삭제"
+  },
+  "confirm": {
+    "message": "확인: 되돌릴 수 없습니다"
+  },
+  "working": {
+    "message": "삭제 중…"
+  },
+  "done": {
+    "message": "삭제했습니다. 탭을 새로고침했습니다."
+  },
+  "failed": {
+    "message": "실패: $1"
+  },
+  "noSite": {
+    "message": "이 페이지에는 삭제할 항목이 없습니다"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Unvisit으로 지운 적 없음"
+  },
+  "lastCleared": {
+    "message": "마지막 삭제 $1 · $2회"
+  },
+  "showCookies": {
+    "message": "개수 보기"
+  }
+}

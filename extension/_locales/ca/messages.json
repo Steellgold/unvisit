@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: esborra les dades d’un lloc"
+  },
+  "description": {
+    "message": "Esborra les galetes, la memòria cau, l’emmagatzematge i l’historial d’un sol lloc amb dos clics."
+  },
+  "title": {
+    "message": "Neteja aquest lloc"
+  },
+  "cookies": {
+    "message": "Galetes"
+  },
+  "cookiesHint": {
+    "message": "Et tanca la sessió a tot el domini, subdominis inclosos"
+  },
+  "storage": {
+    "message": "Dades del lloc"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Memòria cau"
+  },
+  "cacheHint": {
+    "message": "Imatges i fitxers desats"
+  },
+  "history": {
+    "message": "Historial"
+  },
+  "historyHint": {
+    "message": "Pàgines a l’historial: $1"
+  },
+  "clear": {
+    "message": "Esborra les dades"
+  },
+  "confirm": {
+    "message": "Confirma: no es pot desfer"
+  },
+  "working": {
+    "message": "S’està esborrant…"
+  },
+  "done": {
+    "message": "Esborrat. S’ha tornat a carregar la pestanya."
+  },
+  "failed": {
+    "message": "Ha fallat: $1"
+  },
+  "noSite": {
+    "message": "No hi ha res per esborrar en aquesta pàgina"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "No s’ha netejat mai amb Unvisit"
+  },
+  "lastCleared": {
+    "message": "Netejat $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Mostra el nombre"
+  }
+}

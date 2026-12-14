@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: એક સાઇટનો ડેટા સાફ કરો"
+  },
+  "description": {
+    "message": "બે ક્લિકમાં એક સાઇટની કુકી, કૅશ, સ્ટોરેજ અને ઇતિહાસ સાફ કરો."
+  },
+  "title": {
+    "message": "આ સાઇટ સાફ કરો"
+  },
+  "cookies": {
+    "message": "કુકી"
+  },
+  "cookiesHint": {
+    "message": "સબડોમેન સહિત આખા ડોમેનમાંથી તમને સાઇન આઉટ કરે છે"
+  },
+  "storage": {
+    "message": "સાઇટ ડેટા"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "કૅશ"
+  },
+  "cacheHint": {
+    "message": "સાચવેલી છબીઓ અને ફાઇલો"
+  },
+  "history": {
+    "message": "ઇતિહાસ"
+  },
+  "historyHint": {
+    "message": "ઇતિહાસમાંના પેજ: $1"
+  },
+  "clear": {
+    "message": "ડેટા સાફ કરો"
+  },
+  "confirm": {
+    "message": "પુષ્ટિ કરો: પાછું નહીં થાય"
+  },
+  "working": {
+    "message": "સાફ થઈ રહ્યું છે…"
+  },
+  "done": {
+    "message": "સાફ થયું. ટૅબ ફરી લોડ થઈ."
+  },
+  "failed": {
+    "message": "નિષ્ફળ: $1"
+  },
+  "noSite": {
+    "message": "આ પેજ પર સાફ કરવા જેવું કંઈ નથી"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Unvisit વડે ક્યારેય સાફ નથી કર્યું"
+  },
+  "lastCleared": {
+    "message": "છેલ્લે સાફ કર્યું $1 · $2×"
+  },
+  "showCookies": {
+    "message": "સંખ્યા બતાવો"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: wyczyść dane jednej witryny"
+  },
+  "description": {
+    "message": "Usuń pliki cookie, pamięć podręczną, dane i historię jednej witryny dwoma kliknięciami."
+  },
+  "title": {
+    "message": "Wyczyść tę witrynę"
+  },
+  "cookies": {
+    "message": "Pliki cookie"
+  },
+  "cookiesHint": {
+    "message": "Wylogowuje z całej domeny wraz z subdomenami"
+  },
+  "storage": {
+    "message": "Dane witryny"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Pamięć podręczna"
+  },
+  "cacheHint": {
+    "message": "Zapisane obrazy i pliki"
+  },
+  "history": {
+    "message": "Historia"
+  },
+  "historyHint": {
+    "message": "Strony w historii: $1"
+  },
+  "clear": {
+    "message": "Wyczyść dane"
+  },
+  "confirm": {
+    "message": "Potwierdź: nie można cofnąć"
+  },
+  "working": {
+    "message": "Czyszczenie…"
+  },
+  "done": {
+    "message": "Wyczyszczono. Karta została odświeżona."
+  },
+  "failed": {
+    "message": "Niepowodzenie: $1"
+  },
+  "noSite": {
+    "message": "Na tej stronie nie ma czego czyścić"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Jeszcze nie czyszczono w Unvisit"
+  },
+  "lastCleared": {
+    "message": "Ostatnio wyczyszczono $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Pokaż liczbę"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: išvalykite svetainės duomenis"
+  },
+  "description": {
+    "message": "Dviem paspaudimais ištrinkite vienos svetainės slapukus, podėlį, saugyklą ir istoriją."
+  },
+  "title": {
+    "message": "Išvalyti šią svetainę"
+  },
+  "cookies": {
+    "message": "Slapukai"
+  },
+  "cookiesHint": {
+    "message": "Atjungia nuo viso domeno, įskaitant subdomenus"
+  },
+  "storage": {
+    "message": "Svetainės duomenys"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Podėlis"
+  },
+  "cacheHint": {
+    "message": "Išsaugoti vaizdai ir failai"
+  },
+  "history": {
+    "message": "Istorija"
+  },
+  "historyHint": {
+    "message": "Puslapiai istorijoje: $1"
+  },
+  "clear": {
+    "message": "Išvalyti duomenis"
+  },
+  "confirm": {
+    "message": "Patvirtinti: atšaukti negalima"
+  },
+  "working": {
+    "message": "Valoma…"
+  },
+  "done": {
+    "message": "Išvalyta. Skirtukas įkeltas iš naujo."
+  },
+  "failed": {
+    "message": "Nepavyko: $1"
+  },
+  "noSite": {
+    "message": "Šiame puslapyje nėra ko valyti"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Dar nevalyta su Unvisit"
+  },
+  "lastCleared": {
+    "message": "Paskutinį kartą valyta $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Rodyti skaičių"
+  }
+}

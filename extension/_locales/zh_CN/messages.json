@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit：清除单个网站的数据"
+  },
+  "description": {
+    "message": "两次点击即可清除单个网站的 Cookie、缓存、存储数据和历史记录。"
+  },
+  "title": {
+    "message": "清除此网站"
+  },
+  "cookies": {
+    "message": "Cookie"
+  },
+  "cookiesHint": {
+    "message": "退出整个域名的登录状态，包括子域名"
+  },
+  "storage": {
+    "message": "网站数据"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "缓存"
+  },
+  "cacheHint": {
+    "message": "保存的图片和文件"
+  },
+  "history": {
+    "message": "历史记录"
+  },
+  "historyHint": {
+    "message": "历史记录中的网页数：$1"
+  },
+  "clear": {
+    "message": "清除数据"
+  },
+  "confirm": {
+    "message": "确认：无法撤销"
+  },
+  "working": {
+    "message": "正在清除…"
+  },
+  "done": {
+    "message": "已清除，标签页已重新加载。"
+  },
+  "failed": {
+    "message": "失败：$1"
+  },
+  "noSite": {
+    "message": "此页面没有可清除的内容"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "尚未用 Unvisit 清除过"
+  },
+  "lastCleared": {
+    "message": "上次清除：$1 · $2 次"
+  },
+  "showCookies": {
+    "message": "查看数量"
+  }
+}

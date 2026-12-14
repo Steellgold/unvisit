@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: ניקוי הנתונים של אתר אחד"
+  },
+  "description": {
+    "message": "מחיקת עוגיות, מטמון, אחסון והיסטוריה של אתר אחד בשתי לחיצות."
+  },
+  "title": {
+    "message": "ניקוי האתר הזה"
+  },
+  "cookies": {
+    "message": "עוגיות"
+  },
+  "cookiesHint": {
+    "message": "מנתק אותך מכל הדומיין, כולל תת-דומיינים"
+  },
+  "storage": {
+    "message": "נתוני האתר"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "מטמון"
+  },
+  "cacheHint": {
+    "message": "תמונות וקבצים שמורים"
+  },
+  "history": {
+    "message": "היסטוריה"
+  },
+  "historyHint": {
+    "message": "דפים בהיסטוריה: $1"
+  },
+  "clear": {
+    "message": "ניקוי נתונים"
+  },
+  "confirm": {
+    "message": "אישור: לא ניתן לביטול"
+  },
+  "working": {
+    "message": "מנקה…"
+  },
+  "done": {
+    "message": "נוקה. הכרטיסייה נטענה מחדש."
+  },
+  "failed": {
+    "message": "נכשל: $1"
+  },
+  "noSite": {
+    "message": "אין מה לנקות בדף הזה"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "מעולם לא נוקה עם Unvisit"
+  },
+  "lastCleared": {
+    "message": "נוקה לאחרונה $1 · ‏$2×"
+  },
+  "showCookies": {
+    "message": "הצגת הכמות"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: slett dataene til ett nettsted"
+  },
+  "description": {
+    "message": "Slett informasjonskapsler, buffer, lagring og logg for ett nettsted med to klikk."
+  },
+  "title": {
+    "message": "Tøm dette nettstedet"
+  },
+  "cookies": {
+    "message": "Informasjonskapsler"
+  },
+  "cookiesHint": {
+    "message": "Logger deg ut av hele domenet, inkludert underdomener"
+  },
+  "storage": {
+    "message": "Nettstedsdata"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Buffer"
+  },
+  "cacheHint": {
+    "message": "Lagrede bilder og filer"
+  },
+  "history": {
+    "message": "Logg"
+  },
+  "historyHint": {
+    "message": "Sider i loggen: $1"
+  },
+  "clear": {
+    "message": "Slett data"
+  },
+  "confirm": {
+    "message": "Bekreft: kan ikke angres"
+  },
+  "working": {
+    "message": "Sletter…"
+  },
+  "done": {
+    "message": "Slettet. Fanen er lastet inn på nytt."
+  },
+  "failed": {
+    "message": "Mislyktes: $1"
+  },
+  "noSite": {
+    "message": "Det er ingenting å slette på denne siden"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Aldri tømt med Unvisit"
+  },
+  "lastCleared": {
+    "message": "Sist tømt $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Vis antall"
+  }
+}

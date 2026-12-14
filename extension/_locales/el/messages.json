@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: διαγραφή δεδομένων ιστότοπου"
+  },
+  "description": {
+    "message": "Διαγράψτε cookies, κρυφή μνήμη, αποθηκευμένα δεδομένα και ιστορικό ενός ιστότοπου με δύο κλικ."
+  },
+  "title": {
+    "message": "Καθαρισμός αυτού του ιστότοπου"
+  },
+  "cookies": {
+    "message": "Cookies"
+  },
+  "cookiesHint": {
+    "message": "Σας αποσυνδέει από όλον τον τομέα, μαζί με τους υποτομείς"
+  },
+  "storage": {
+    "message": "Δεδομένα ιστότοπου"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Κρυφή μνήμη"
+  },
+  "cacheHint": {
+    "message": "Αποθηκευμένες εικόνες και αρχεία"
+  },
+  "history": {
+    "message": "Ιστορικό"
+  },
+  "historyHint": {
+    "message": "Σελίδες στο ιστορικό: $1"
+  },
+  "clear": {
+    "message": "Διαγραφή δεδομένων"
+  },
+  "confirm": {
+    "message": "Επιβεβαίωση: δεν αναιρείται"
+  },
+  "working": {
+    "message": "Γίνεται διαγραφή…"
+  },
+  "done": {
+    "message": "Διαγράφηκαν. Η καρτέλα φορτώθηκε ξανά."
+  },
+  "failed": {
+    "message": "Απέτυχε: $1"
+  },
+  "noSite": {
+    "message": "Δεν υπάρχει κάτι για διαγραφή σε αυτή τη σελίδα"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Δεν έχει καθαριστεί ποτέ με το Unvisit"
+  },
+  "lastCleared": {
+    "message": "Τελευταίος καθαρισμός $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Εμφάνιση πλήθους"
+  }
+}

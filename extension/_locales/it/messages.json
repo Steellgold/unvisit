@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: cancella i dati di un sito"
+  },
+  "description": {
+    "message": "Cancella cookie, cache, archiviazione e cronologia di un solo sito con due clic."
+  },
+  "title": {
+    "message": "Pulisci questo sito"
+  },
+  "cookies": {
+    "message": "Cookie"
+  },
+  "cookiesHint": {
+    "message": "Ti disconnette dall’intero dominio, sottodomini compresi"
+  },
+  "storage": {
+    "message": "Dati del sito"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Cache"
+  },
+  "cacheHint": {
+    "message": "Immagini e file salvati"
+  },
+  "history": {
+    "message": "Cronologia"
+  },
+  "historyHint": {
+    "message": "Pagine in cronologia: $1"
+  },
+  "clear": {
+    "message": "Cancella dati"
+  },
+  "confirm": {
+    "message": "Conferma: irreversibile"
+  },
+  "working": {
+    "message": "Cancellazione…"
+  },
+  "done": {
+    "message": "Cancellato. Scheda ricaricata."
+  },
+  "failed": {
+    "message": "Errore: $1"
+  },
+  "noSite": {
+    "message": "Niente da cancellare in questa pagina"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Mai pulito con Unvisit"
+  },
+  "lastCleared": {
+    "message": "Pulito $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Mostra il numero"
+  }
+}

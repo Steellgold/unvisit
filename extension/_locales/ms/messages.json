@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: padam data satu tapak"
+  },
+  "description": {
+    "message": "Padam kuki, cache, storan dan sejarah satu tapak sahaja dengan dua klik."
+  },
+  "title": {
+    "message": "Kosongkan tapak ini"
+  },
+  "cookies": {
+    "message": "Kuki"
+  },
+  "cookiesHint": {
+    "message": "Melog keluar anda daripada seluruh domain, termasuk subdomain"
+  },
+  "storage": {
+    "message": "Data tapak"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Cache"
+  },
+  "cacheHint": {
+    "message": "Imej dan fail disimpan"
+  },
+  "history": {
+    "message": "Sejarah"
+  },
+  "historyHint": {
+    "message": "Halaman dalam sejarah: $1"
+  },
+  "clear": {
+    "message": "Padam data"
+  },
+  "confirm": {
+    "message": "Sahkan: tidak boleh dibuat asal"
+  },
+  "working": {
+    "message": "Memadam…"
+  },
+  "done": {
+    "message": "Dipadam. Tab dimuat semula."
+  },
+  "failed": {
+    "message": "Gagal: $1"
+  },
+  "noSite": {
+    "message": "Tiada apa untuk dipadam di halaman ini"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Tidak pernah dikosongkan dengan Unvisit"
+  },
+  "lastCleared": {
+    "message": "Kali terakhir dikosongkan $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Tunjukkan jumlah"
+  }
+}

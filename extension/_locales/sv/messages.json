@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: rensa en webbplats data"
+  },
+  "description": {
+    "message": "Radera kakor, cache, lagring och historik för en enda webbplats med två klick."
+  },
+  "title": {
+    "message": "Rensa den här webbplatsen"
+  },
+  "cookies": {
+    "message": "Kakor"
+  },
+  "cookiesHint": {
+    "message": "Loggar ut dig från hela domänen, inklusive underdomäner"
+  },
+  "storage": {
+    "message": "Webbplatsdata"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Cache"
+  },
+  "cacheHint": {
+    "message": "Sparade bilder och filer"
+  },
+  "history": {
+    "message": "Historik"
+  },
+  "historyHint": {
+    "message": "Sidor i historiken: $1"
+  },
+  "clear": {
+    "message": "Rensa data"
+  },
+  "confirm": {
+    "message": "Bekräfta: går inte att ångra"
+  },
+  "working": {
+    "message": "Rensar…"
+  },
+  "done": {
+    "message": "Rensat. Fliken har lästs in igen."
+  },
+  "failed": {
+    "message": "Misslyckades: $1"
+  },
+  "noSite": {
+    "message": "Det finns inget att rensa på den här sidan"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Aldrig rensad med Unvisit"
+  },
+  "lastCleared": {
+    "message": "Senast rensad $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Visa antal"
+  }
+}

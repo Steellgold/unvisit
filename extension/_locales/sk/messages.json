@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: vymazanie údajov jedného webu"
+  },
+  "description": {
+    "message": "Vymažte súbory cookie, vyrovnávaciu pamäť, úložisko a históriu jedného webu dvoma kliknutiami."
+  },
+  "title": {
+    "message": "Vymazať tento web"
+  },
+  "cookies": {
+    "message": "Súbory cookie"
+  },
+  "cookiesHint": {
+    "message": "Odhlási vás z celej domény vrátane subdomén"
+  },
+  "storage": {
+    "message": "Údaje webu"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Vyrovnávacia pamäť"
+  },
+  "cacheHint": {
+    "message": "Uložené obrázky a súbory"
+  },
+  "history": {
+    "message": "História"
+  },
+  "historyHint": {
+    "message": "Stránky v histórii: $1"
+  },
+  "clear": {
+    "message": "Vymazať údaje"
+  },
+  "confirm": {
+    "message": "Potvrdiť: nedá sa vrátiť"
+  },
+  "working": {
+    "message": "Vymazáva sa…"
+  },
+  "done": {
+    "message": "Vymazané. Karta sa znova načítala."
+  },
+  "failed": {
+    "message": "Zlyhalo: $1"
+  },
+  "noSite": {
+    "message": "Na tejto stránke nie je čo vymazať"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Pomocou Unvisit ešte nevymazané"
+  },
+  "lastCleared": {
+    "message": "Vymazané $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Zobraziť počet"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: ryd ét websteds data"
+  },
+  "description": {
+    "message": "Slet cookies, cache, lagring og historik for et enkelt websted med to klik."
+  },
+  "title": {
+    "message": "Ryd dette websted"
+  },
+  "cookies": {
+    "message": "Cookies"
+  },
+  "cookiesHint": {
+    "message": "Logger dig ud af hele domænet, inklusive underdomæner"
+  },
+  "storage": {
+    "message": "Webstedsdata"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Cache"
+  },
+  "cacheHint": {
+    "message": "Gemte billeder og filer"
+  },
+  "history": {
+    "message": "Historik"
+  },
+  "historyHint": {
+    "message": "Sider i historikken: $1"
+  },
+  "clear": {
+    "message": "Ryd data"
+  },
+  "confirm": {
+    "message": "Bekræft: kan ikke fortrydes"
+  },
+  "working": {
+    "message": "Rydder…"
+  },
+  "done": {
+    "message": "Ryddet. Fanen er genindlæst."
+  },
+  "failed": {
+    "message": "Mislykkedes: $1"
+  },
+  "noSite": {
+    "message": "Der er intet at rydde på denne side"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Aldrig ryddet med Unvisit"
+  },
+  "lastCleared": {
+    "message": "Sidst ryddet $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Vis antal"
+  }
+}

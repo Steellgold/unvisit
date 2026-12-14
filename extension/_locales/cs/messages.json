@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: vymazání dat jednoho webu"
+  },
+  "description": {
+    "message": "Vymažte soubory cookie, mezipaměť, úložiště a historii jediného webu dvěma kliknutími."
+  },
+  "title": {
+    "message": "Vymazat tento web"
+  },
+  "cookies": {
+    "message": "Soubory cookie"
+  },
+  "cookiesHint": {
+    "message": "Odhlásí vás z celé domény včetně subdomén"
+  },
+  "storage": {
+    "message": "Data webu"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Mezipaměť"
+  },
+  "cacheHint": {
+    "message": "Uložené obrázky a soubory"
+  },
+  "history": {
+    "message": "Historie"
+  },
+  "historyHint": {
+    "message": "Stránky v historii: $1"
+  },
+  "clear": {
+    "message": "Vymazat data"
+  },
+  "confirm": {
+    "message": "Potvrdit: nelze vrátit zpět"
+  },
+  "working": {
+    "message": "Mazání…"
+  },
+  "done": {
+    "message": "Vymazáno. Karta se znovu načetla."
+  },
+  "failed": {
+    "message": "Nezdařilo se: $1"
+  },
+  "noSite": {
+    "message": "Na této stránce není co mazat"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Pomocí Unvisit zatím nevymazáno"
+  },
+  "lastCleared": {
+    "message": "Vymazáno $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Zobrazit počet"
+  }
+}

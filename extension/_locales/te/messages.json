@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: ఒక సైట్ డేటాను తొలగించండి"
+  },
+  "description": {
+    "message": "ఒక్క సైట్ కుక్కీలు, కాష్, నిల్వ, చరిత్రను రెండు క్లిక్‌లలో తొలగించండి."
+  },
+  "title": {
+    "message": "ఈ సైట్‌ను క్లియర్ చేయండి"
+  },
+  "cookies": {
+    "message": "కుక్కీలు"
+  },
+  "cookiesHint": {
+    "message": "సబ్‌డొమైన్‌లతో సహా మొత్తం డొమైన్ నుండి సైన్ అవుట్ చేస్తుంది"
+  },
+  "storage": {
+    "message": "సైట్ డేటా"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "కాష్"
+  },
+  "cacheHint": {
+    "message": "సేవ్ చేసిన చిత్రాలు, ఫైళ్లు"
+  },
+  "history": {
+    "message": "చరిత్ర"
+  },
+  "historyHint": {
+    "message": "చరిత్రలోని పేజీలు: $1"
+  },
+  "clear": {
+    "message": "డేటాను తొలగించు"
+  },
+  "confirm": {
+    "message": "నిర్ధారించండి: వెనక్కి తీసుకోలేరు"
+  },
+  "working": {
+    "message": "తొలగిస్తోంది…"
+  },
+  "done": {
+    "message": "తొలగించబడింది. ట్యాబ్ మళ్లీ లోడ్ అయింది."
+  },
+  "failed": {
+    "message": "విఫలమైంది: $1"
+  },
+  "noSite": {
+    "message": "ఈ పేజీలో తొలగించడానికి ఏమీ లేదు"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Unvisitతో ఇంతవరకు క్లియర్ చేయలేదు"
+  },
+  "lastCleared": {
+    "message": "చివరిగా క్లియర్ చేసింది $1 · $2×"
+  },
+  "showCookies": {
+    "message": "సంఖ్యను చూపు"
+  }
+}

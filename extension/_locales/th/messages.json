@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: ล้างข้อมูลของเว็บไซต์เดียว"
+  },
+  "description": {
+    "message": "ล้างคุกกี้ แคช พื้นที่เก็บข้อมูล และประวัติของเว็บไซต์เดียวด้วยสองคลิก"
+  },
+  "title": {
+    "message": "ล้างเว็บไซต์นี้"
+  },
+  "cookies": {
+    "message": "คุกกี้"
+  },
+  "cookiesHint": {
+    "message": "ออกจากระบบทั้งโดเมน รวมถึงโดเมนย่อย"
+  },
+  "storage": {
+    "message": "ข้อมูลเว็บไซต์"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "แคช"
+  },
+  "cacheHint": {
+    "message": "รูปภาพและไฟล์ที่บันทึกไว้"
+  },
+  "history": {
+    "message": "ประวัติ"
+  },
+  "historyHint": {
+    "message": "หน้าในประวัติ: $1"
+  },
+  "clear": {
+    "message": "ล้างข้อมูล"
+  },
+  "confirm": {
+    "message": "ยืนยัน: ย้อนกลับไม่ได้"
+  },
+  "working": {
+    "message": "กำลังล้าง…"
+  },
+  "done": {
+    "message": "ล้างแล้ว โหลดแท็บใหม่แล้ว"
+  },
+  "failed": {
+    "message": "ล้มเหลว: $1"
+  },
+  "noSite": {
+    "message": "หน้านี้ไม่มีอะไรให้ล้าง"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "ยังไม่เคยล้างด้วย Unvisit"
+  },
+  "lastCleared": {
+    "message": "ล้างล่าสุด $1 · $2×"
+  },
+  "showCookies": {
+    "message": "ดูจำนวน"
+  }
+}

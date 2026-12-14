@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: ಒಂದು ಸೈಟ್‌ನ ಡೇಟಾ ಅಳಿಸಿ"
+  },
+  "description": {
+    "message": "ಒಂದು ಸೈಟ್‌ನ ಕುಕೀಗಳು, ಕ್ಯಾಶ್, ಸಂಗ್ರಹಣೆ ಮತ್ತು ಇತಿಹಾಸವನ್ನು ಎರಡು ಕ್ಲಿಕ್‌ಗಳಲ್ಲಿ ಅಳಿಸಿ."
+  },
+  "title": {
+    "message": "ಈ ಸೈಟ್ ಅನ್ನು ತೆರವುಗೊಳಿಸಿ"
+  },
+  "cookies": {
+    "message": "ಕುಕೀಗಳು"
+  },
+  "cookiesHint": {
+    "message": "ಉಪಡೊಮೇನ್‌ಗಳೂ ಸೇರಿ ಇಡೀ ಡೊಮೇನ್‌ನಿಂದ ಸೈನ್ ಔಟ್ ಮಾಡುತ್ತದೆ"
+  },
+  "storage": {
+    "message": "ಸೈಟ್ ಡೇಟಾ"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "ಕ್ಯಾಶ್"
+  },
+  "cacheHint": {
+    "message": "ಉಳಿಸಿದ ಚಿತ್ರಗಳು ಮತ್ತು ಫೈಲ್‌ಗಳು"
+  },
+  "history": {
+    "message": "ಇತಿಹಾಸ"
+  },
+  "historyHint": {
+    "message": "ಇತಿಹಾಸದಲ್ಲಿರುವ ಪುಟಗಳು: $1"
+  },
+  "clear": {
+    "message": "ಡೇಟಾ ಅಳಿಸಿ"
+  },
+  "confirm": {
+    "message": "ದೃಢೀಕರಿಸಿ: ರದ್ದುಗೊಳಿಸಲಾಗದು"
+  },
+  "working": {
+    "message": "ಅಳಿಸಲಾಗುತ್ತಿದೆ…"
+  },
+  "done": {
+    "message": "ಅಳಿಸಲಾಗಿದೆ. ಟ್ಯಾಬ್ ಮರುಲೋಡ್ ಆಗಿದೆ."
+  },
+  "failed": {
+    "message": "ವಿಫಲವಾಗಿದೆ: $1"
+  },
+  "noSite": {
+    "message": "ಈ ಪುಟದಲ್ಲಿ ಅಳಿಸಲು ಏನೂ ಇಲ್ಲ"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Unvisit ಮೂಲಕ ಎಂದೂ ತೆರವುಗೊಳಿಸಿಲ್ಲ"
+  },
+  "lastCleared": {
+    "message": "ಕೊನೆಯದಾಗಿ ತೆರವುಗೊಳಿಸಿದ್ದು $1 · $2×"
+  },
+  "showCookies": {
+    "message": "ಸಂಖ್ಯೆ ತೋರಿಸಿ"
+  }
+}

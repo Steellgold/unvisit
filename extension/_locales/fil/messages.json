@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: burahin ang data ng isang site"
+  },
+  "description": {
+    "message": "Burahin ang cookies, cache, storage at history ng iisang site sa dalawang click."
+  },
+  "title": {
+    "message": "Linisin ang site na ito"
+  },
+  "cookies": {
+    "message": "Cookies"
+  },
+  "cookiesHint": {
+    "message": "Isa-sign out ka sa buong domain, kasama ang mga subdomain"
+  },
+  "storage": {
+    "message": "Data ng site"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Cache"
+  },
+  "cacheHint": {
+    "message": "Mga naka-save na larawan at file"
+  },
+  "history": {
+    "message": "History"
+  },
+  "historyHint": {
+    "message": "Mga page sa history: $1"
+  },
+  "clear": {
+    "message": "Burahin ang data"
+  },
+  "confirm": {
+    "message": "Kumpirmahin: hindi na maibabalik"
+  },
+  "working": {
+    "message": "Binubura…"
+  },
+  "done": {
+    "message": "Nabura na. Na-reload ang tab."
+  },
+  "failed": {
+    "message": "Nabigo: $1"
+  },
+  "noSite": {
+    "message": "Walang mabubura sa page na ito"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Hindi pa nalinis gamit ang Unvisit"
+  },
+  "lastCleared": {
+    "message": "Huling nilinis $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Ipakita ang bilang"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: ഒരു സൈറ്റിന്റെ ഡാറ്റ മായ്ക്കുക"
+  },
+  "description": {
+    "message": "ഒരു സൈറ്റിന്റെ കുക്കികളും കാഷെയും സ്റ്റോറേജും ചരിത്രവും രണ്ട് ക്ലിക്കിൽ മായ്ക്കുക."
+  },
+  "title": {
+    "message": "ഈ സൈറ്റ് മായ്ക്കുക"
+  },
+  "cookies": {
+    "message": "കുക്കികൾ"
+  },
+  "cookiesHint": {
+    "message": "സബ്‌ഡൊമെയ്‌നുകൾ ഉൾപ്പെടെ മുഴുവൻ ഡൊമെയ്‌നിൽ നിന്നും സൈൻ ഔട്ട് ചെയ്യും"
+  },
+  "storage": {
+    "message": "സൈറ്റ് ഡാറ്റ"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "കാഷെ"
+  },
+  "cacheHint": {
+    "message": "സംരക്ഷിച്ച ചിത്രങ്ങളും ഫയലുകളും"
+  },
+  "history": {
+    "message": "ചരിത്രം"
+  },
+  "historyHint": {
+    "message": "ചരിത്രത്തിലെ പേജുകൾ: $1"
+  },
+  "clear": {
+    "message": "ഡാറ്റ മായ്ക്കുക"
+  },
+  "confirm": {
+    "message": "സ്ഥിരീകരിക്കുക: പഴയപടിയാക്കാനാവില്ല"
+  },
+  "working": {
+    "message": "മായ്ക്കുന്നു…"
+  },
+  "done": {
+    "message": "മായ്ച്ചു. ടാബ് വീണ്ടും ലോഡ് ചെയ്തു."
+  },
+  "failed": {
+    "message": "പരാജയപ്പെട്ടു: $1"
+  },
+  "noSite": {
+    "message": "ഈ പേജിൽ മായ്ക്കാൻ ഒന്നുമില്ല"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Unvisit ഉപയോഗിച്ച് ഇതുവരെ മായ്ച്ചിട്ടില്ല"
+  },
+  "lastCleared": {
+    "message": "അവസാനം മായ്ച്ചത് $1 · $2×"
+  },
+  "showCookies": {
+    "message": "എണ്ണം കാണുക"
+  }
+}

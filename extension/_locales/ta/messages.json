@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: ஒரு தளத்தின் தரவை அழி"
+  },
+  "description": {
+    "message": "ஒரே தளத்தின் குக்கீகள், தற்காலிகச் சேமிப்பு, சேமிப்பகம், வரலாற்றை இரண்டு கிளிக்கில் அழிக்கவும்."
+  },
+  "title": {
+    "message": "இந்தத் தளத்தை அழி"
+  },
+  "cookies": {
+    "message": "குக்கீகள்"
+  },
+  "cookiesHint": {
+    "message": "துணை டொமைன்கள் உட்பட முழு டொமைனிலிருந்தும் வெளியேற்றும்"
+  },
+  "storage": {
+    "message": "தளத் தரவு"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "தற்காலிகச் சேமிப்பு"
+  },
+  "cacheHint": {
+    "message": "சேமித்த படங்களும் கோப்புகளும்"
+  },
+  "history": {
+    "message": "வரலாறு"
+  },
+  "historyHint": {
+    "message": "வரலாற்றில் உள்ள பக்கங்கள்: $1"
+  },
+  "clear": {
+    "message": "தரவை அழி"
+  },
+  "confirm": {
+    "message": "உறுதிசெய்: மீட்க முடியாது"
+  },
+  "working": {
+    "message": "அழிக்கப்படுகிறது…"
+  },
+  "done": {
+    "message": "அழிக்கப்பட்டது. தாவல் மீண்டும் ஏற்றப்பட்டது."
+  },
+  "failed": {
+    "message": "தோல்வி: $1"
+  },
+  "noSite": {
+    "message": "இந்தப் பக்கத்தில் அழிக்க எதுவும் இல்லை"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Unvisit மூலம் இதுவரை அழிக்கப்படவில்லை"
+  },
+  "lastCleared": {
+    "message": "கடைசியாக அழித்தது $1 · $2×"
+  },
+  "showCookies": {
+    "message": "எண்ணிக்கையைக் காட்டு"
+  }
+}

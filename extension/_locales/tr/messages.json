@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: tek bir sitenin verilerini sil"
+  },
+  "description": {
+    "message": "Tek bir sitenin çerezlerini, önbelleğini, depolamasını ve geçmişini iki tıkla silin."
+  },
+  "title": {
+    "message": "Bu siteyi temizle"
+  },
+  "cookies": {
+    "message": "Çerezler"
+  },
+  "cookiesHint": {
+    "message": "Alt alan adları dahil tüm alan adında oturumunuzu kapatır"
+  },
+  "storage": {
+    "message": "Site verileri"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Önbellek"
+  },
+  "cacheHint": {
+    "message": "Kaydedilen resimler ve dosyalar"
+  },
+  "history": {
+    "message": "Geçmiş"
+  },
+  "historyHint": {
+    "message": "Geçmişteki sayfalar: $1"
+  },
+  "clear": {
+    "message": "Verileri temizle"
+  },
+  "confirm": {
+    "message": "Onayla: geri alınamaz"
+  },
+  "working": {
+    "message": "Temizleniyor…"
+  },
+  "done": {
+    "message": "Temizlendi. Sekme yeniden yüklendi."
+  },
+  "failed": {
+    "message": "Başarısız: $1"
+  },
+  "noSite": {
+    "message": "Bu sayfada temizlenecek bir şey yok"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Unvisit ile hiç temizlenmedi"
+  },
+  "lastCleared": {
+    "message": "Son temizleme $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Sayıyı göster"
+  }
+}

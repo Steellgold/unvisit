@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: очищення даних одного сайту"
+  },
+  "description": {
+    "message": "Видаліть файли cookie, кеш, сховище та історію одного сайту двома клацаннями."
+  },
+  "title": {
+    "message": "Очистити цей сайт"
+  },
+  "cookies": {
+    "message": "Файли cookie"
+  },
+  "cookiesHint": {
+    "message": "Вихід з усього домену разом із піддоменами"
+  },
+  "storage": {
+    "message": "Дані сайту"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "Кеш"
+  },
+  "cacheHint": {
+    "message": "Збережені зображення та файли"
+  },
+  "history": {
+    "message": "Історія"
+  },
+  "historyHint": {
+    "message": "Сторінок в історії: $1"
+  },
+  "clear": {
+    "message": "Видалити дані"
+  },
+  "confirm": {
+    "message": "Підтвердити: скасувати не можна"
+  },
+  "working": {
+    "message": "Видалення…"
+  },
+  "done": {
+    "message": "Видалено. Вкладку перезавантажено."
+  },
+  "failed": {
+    "message": "Помилка: $1"
+  },
+  "noSite": {
+    "message": "На цій сторінці нема чого видаляти"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Ще не очищався за допомогою Unvisit"
+  },
+  "lastCleared": {
+    "message": "Очищено $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Показати кількість"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "name": {
+    "message": "Unvisit: एका साइटचा डेटा साफ करा"
+  },
+  "description": {
+    "message": "दोन क्लिकमध्ये एका साइटच्या कुकीज, कॅशे, स्टोरेज आणि इतिहास हटवा."
+  },
+  "title": {
+    "message": "ही साइट साफ करा"
+  },
+  "cookies": {
+    "message": "कुकीज"
+  },
+  "cookiesHint": {
+    "message": "सबडोमेनसह संपूर्ण डोमेनमधून तुम्हाला साइन आउट करते"
+  },
+  "storage": {
+    "message": "साइट डेटा"
+  },
+  "storageHint": {
+    "message": "localStorage, IndexedDB, service workers"
+  },
+  "cache": {
+    "message": "कॅशे"
+  },
+  "cacheHint": {
+    "message": "सेव्ह केलेल्या इमेज आणि फाइल"
+  },
+  "history": {
+    "message": "इतिहास"
+  },
+  "historyHint": {
+    "message": "इतिहासातील पेज: $1"
+  },
+  "clear": {
+    "message": "डेटा साफ करा"
+  },
+  "confirm": {
+    "message": "खात्री करा: पूर्ववत होणार नाही"
+  },
+  "working": {
+    "message": "साफ करत आहे…"
+  },
+  "done": {
+    "message": "साफ झाले. टॅब पुन्हा लोड झाला."
+  },
+  "failed": {
+    "message": "अयशस्वी: $1"
+  },
+  "noSite": {
+    "message": "या पेजवर साफ करण्यासारखे काही नाही"
+  },
+  "shortName": {
+    "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Unvisit ने कधीही साफ केलेले नाही"
+  },
+  "lastCleared": {
+    "message": "शेवटचे साफ केले $1 · $2×"
+  },
+  "showCookies": {
+    "message": "संख्या पहा"
+  }
+}
