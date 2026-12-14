@@ -23,6 +23,8 @@ export function frame({ html, css, shared, script }: Sources, m: Messages, lang:
         deleteUrl: async ({ url }) => { pages = pages.filter((p) => p.url !== url); },
       },
       scripting: { executeScript: async () => {} },
+      permissions: { contains: async () => true },
+      cookies: { getAll: async () => Array(12) },
       browsingData: { remove: async () => {} },
     };
   </script>`;

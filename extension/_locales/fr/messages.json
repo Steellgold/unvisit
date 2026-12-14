@@ -52,5 +52,14 @@
   },
   "shortName": {
     "message": "Unvisit"
+  },
+  "neverCleared": {
+    "message": "Jamais effacé avec Unvisit"
+  },
+  "lastCleared": {
+    "message": "Effacé $1 · $2×"
+  },
+  "showCookies": {
+    "message": "Voir le nombre"
   }
 }

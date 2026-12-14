@@ -10,12 +10,13 @@
   <header>
     <h1 data-i18n="title"></h1>
     <p id="site">…</p>
+    <p id="last"></p>
   </header>
 
   <form id="form">
     <fieldset>
-      <label><input type="checkbox" name="cookies" checked><span><b data-i18n="cookies"></b><small data-i18n="cookiesHint"></small></span></label>
-      <label><input type="checkbox" name="storage" checked><span><b data-i18n="storage"></b><small data-i18n="storageHint"></small></span></label>
+      <label><input type="checkbox" name="cookies" checked><span><b data-i18n="cookies"></b> <em id="cookieCount"></em> <button type="button" id="showCookies" data-i18n="showCookies" hidden></button><small data-i18n="cookiesHint"></small></span></label>
+      <label><input type="checkbox" name="storage" checked><span><b data-i18n="storage"></b> <em id="size"></em><small data-i18n="storageHint"></small></span></label>
       <label><input type="checkbox" name="cache" checked><span><b data-i18n="cache"></b><small data-i18n="cacheHint"></small></span></label>
       <label><input type="checkbox" name="history" checked><span><b data-i18n="history"></b><small id="count"></small></span></label>
     </fieldset>

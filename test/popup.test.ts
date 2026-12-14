@@ -8,14 +8,15 @@ const calls: { deleted: string[]; origins?: string[]; types?: Record<string, boo
 const inputs = ['cookies', 'storage', 'cache', 'history'].map((name) => ({ name, checked: true }));
 const listeners: Record<string, (event: object) => unknown> = {};
 const sent: object[] = [];
+const stored: { choices?: Record<string, string[]>; clears?: Record<string, { at: number; count: number }> } = {};
 const elements: Record<string, any> = {
   form: { querySelectorAll: () => inputs, addEventListener: (type: string, fn: (event: object) => unknown) => { listeners[type] = fn; } },
-  clear: { classList: { toggle() {} } }, status: {}, site: {}, count: {},
+  clear: { classList: { toggle() {} } }, status: {}, site: {}, count: {}, last: {}, size: {}, cookieCount: {}, showCookies: { addEventListener() {} },
 };
 const chrome = {
   i18n: { getMessage: (key: string) => key, getUILanguage: () => 'en' },
   tabs: { query: async () => [{ id: 1, url: 'https://www.example.com/a' }] },
-  storage: { local: { get: async () => ({}), set: async () => {} } },
+  storage: { local: { get: async () => ({ ...stored }), set: async (value: object) => void Object.assign(stored, value) } },
   runtime: { sendMessage: async (message: object) => { sent.push(message); return {}; } },
   history: {
     search: async () => [
@@ -24,6 +25,8 @@ const chrome = {
     ].map((url) => ({ url })),
     deleteUrl: async ({ url }: { url: string }) => calls.deleted.push(url),
   },
+  permissions: { contains: async () => true },
+  cookies: { getAll: async () => [{}, {}, {}] },
   scripting: { executeScript: async () => {} },
   browsingData: { remove: async ({ origins }: { origins: string[] }, types: Record<string, boolean>) => Object.assign(calls, { origins, types }) },
 };
@@ -51,5 +54,14 @@ setImmediate(async () => {
   assert(!calls.origins!.some((o) => o.includes('notexample') || o.includes('google')));
   assert(calls.types!.cookies && calls.types!.cache && calls.types!.indexedDB);
   assert.strictEqual(elements.status.className, '', elements.status.textContent);
+  const [record] = Object.entries(stored.clears!);
+  assert.strictEqual(record[1].count, 1);
+  assert(!record[0].includes('example'), 'domain stored in clear text');
+  assert.strictEqual(elements.last.textContent, 'lastCleared');
+  assert.strictEqual(elements.cookieCount.textContent, '3');
+  // Unticking a box is remembered for this site only.
+  inputs[0].checked = false;
+  await listeners.change({});
+  assert.deepStrictEqual(JSON.parse(JSON.stringify(Object.values(stored.choices!))), [['cookies']]);
   console.log('OK');
 });

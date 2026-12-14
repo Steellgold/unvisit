@@ -111,10 +111,14 @@ try {
   await background(`chrome.tabs.query({ url: '${target.replace(/:\d+/, '')}*' }).then(([tab]) => openPanel(tab))`);
   const popup = await panelFrame();
   assert.strictEqual(await popup.evaluate(`document.getElementById('site').textContent`), 'localhost');
+  await until(() => popup.evaluate(`document.getElementById('cookieCount').textContent === '1'`), 'cookie count');
 
   await popup.evaluate(`document.getElementById('clear').click()`);
   assert.strictEqual((await site.evaluate(read))[0], 'k=1', 'first click must not delete');
   await popup.evaluate(`document.getElementById('clear').click()`).catch(() => {});
+
+  // The right-click menu exists (a test cannot click it).
+  await background(`new Promise((done, fail) => chrome.contextMenus.update('clear', {}, () => chrome.runtime.lastError ? fail(new Error(chrome.runtime.lastError.message)) : done(true)))`);
 
   // The reload removes the panel, a new one comes back to confirm.
   const after = await panelFrame(popup.targetId);

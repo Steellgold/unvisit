@@ -51,11 +51,27 @@ async function openPanel(tab: { id?: number }, done = false) {
   });
 }
 
-chrome.action.onClicked.addListener((tab) => openPanel(tab).catch(async () => {
+const show = (tab: chrome.tabs.Tab) => openPanel(tab).catch(async () => {
   // Browser pages and error pages refuse injection: fall back to the regular popup for this tab.
   await chrome.action.setPopup({ tabId: tab.id, popup: 'popup.html' });
   await chrome.action.openPopup?.().catch(() => {});
-}));
+});
+
+chrome.action.onClicked.addListener(show);
+
+chrome.runtime.onInstalled.addListener(() => chrome.contextMenus.removeAll(() => chrome.contextMenus.create({
+  id: 'clear',
+  title: chrome.i18n.getMessage('title'),
+  contexts: ['page'],
+  documentUrlPatterns: ['http://*/*', 'https://*/*'],
+})));
+
+// The menu only opens Unvisit: nothing is deleted without the two clicks in it.
+chrome.contextMenus.onClicked.addListener((_, tab) => {
+  // Firefox has no in-page panel: its regular popup opens instead.
+  if (isFirefox) return void chrome.action.openPopup();
+  if (tab) show(tab);
+});
 
 // Resolves once the tab has finished loading again, or after 10 s for a page that never does.
 const reload = (tabId: number, bypassCache: boolean) => new Promise<void>((resolve, reject) => {
