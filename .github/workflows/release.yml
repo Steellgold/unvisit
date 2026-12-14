@@ -1,0 +1,44 @@
+name: Store packages
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    # The build zips with the tar.exe of Windows: it writes the forward slashes Mozilla requires.
+    runs-on: windows-latest
+    steps:
+      # Same line endings in the packages and in the source archive.
+      - run: git config --global core.autocrlf false
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run package
+      - name: Archive the sources for Mozilla
+        shell: bash
+        run: |
+          version=$(node -p "require('./extension/manifest.json').version")
+          git archive --format=zip -o "store/firefox/unvisit-firefox-source-$version.zip" HEAD
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+      # archive: false uploads each zip as it is, not wrapped in a second zip.
+      - uses: actions/upload-artifact@v7
+        with:
+          path: store/chrome/unvisit-chrome-${{ env.VERSION }}.zip
+          archive: false
+      - uses: actions/upload-artifact@v7
+        with:
+          path: store/firefox/unvisit-firefox-${{ env.VERSION }}.zip
+          archive: false
+      - uses: actions/upload-artifact@v7
+        with:
+          path: store/firefox/unvisit-firefox-source-${{ env.VERSION }}.zip
+          archive: false
