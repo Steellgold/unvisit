@@ -20,7 +20,7 @@ const getMenu = (style = '') => `<details class="menu">
   <summary class="button ${style}"><span class="browser">${logo(current)}</span>${t.get}${chevron}</summary>
   <div class="items">
     <a href="${STORE.chrome}">${logo('chrome')}Chrome</a>
-    <a href="${STORE.firefox}">${logo('firefox')}Firefox</a>
+    <span aria-disabled="true">${logo('firefox')}Firefox<small>${t.soon}</small></span>
   </div>
 </details>`;
 

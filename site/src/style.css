@@ -29,10 +29,12 @@ details[open] > summary .chevron { rotate: 180deg; }
 .items { position: absolute; z-index: 6; top: calc(100% + 6px); right: 0; min-width: 100%; width: max-content; padding: 6px; border: 1px solid var(--border); border-radius: 10px; background: #fff; box-shadow: 0 12px 32px #0000001a; }
 .items > * { display: flex; align-items: center; gap: 10px; padding: 8px 32px 8px 10px; border-radius: 6px; font-size: 14px; }
 .items a:hover { background: #f5f5f5; }
+.items [aria-disabled] { padding-right: 10px; color: var(--muted); cursor: default; }
+.items [aria-disabled] img { opacity: 0.5; }
 .items img, .browser img { width: 16px; height: 16px; }
 /* A flex box, so the logo is centred on the label instead of sitting on its baseline. */
 .browser { display: flex; }
-.items small { margin-left: auto; font-size: 10px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.08em; }
+.items small { margin-left: auto; padding: 2px 8px; border-radius: 99px; background: #bdf0d2; color: #0a0a0a; font-size: 10px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.08em; }
 .up .items { top: auto; bottom: calc(100% + 6px); right: auto; left: 0; }
 
 .hero, .end { text-align: center; }

@@ -1,12 +1,12 @@
 // Every string of the website. One page per topic, the language is picked in the browser.
 
-// Fill these in once the extension is published.
-export const STORE = { chrome: 'https://chromewebstore.google.com/detail/unvisit-clear-one-site%E2%80%99s/lfgolfkfpiggehoopcaohdjcacgndgcm', firefox: '#' };
+// Firefox shows as "soon" in the menu until its listing is published.
+export const STORE = { chrome: 'https://chromewebstore.google.com/detail/unvisit-clear-one-site%E2%80%99s/lfgolfkfpiggehoopcaohdjcacgndgcm' };
 
 export const text = {
   en: {
     name: 'English', title: 'Unvisit: forget one site',
-    get: 'Get extension', more: 'Learn more', tagline: 'No tracking. No account. Free forever.',
+    get: 'Get extension', soon: 'Soon', more: 'Learn more', tagline: 'No tracking. No account. Free forever.',
     h1: 'Forget one site. Keep the rest.', lead: 'Unvisit wipes the cookies, cache, storage and history of the site you are on, and leaves everything else alone.',
     try: 'Try it: this is the real popup, on a pretend site.',
     step: 'Step', steps: [
@@ -31,7 +31,7 @@ export const text = {
   },
   fr: {
     name: 'Français', title: 'Unvisit : oubliez un site',
-    get: 'Installer l’extension', more: 'En savoir plus', tagline: 'Sans suivi. Sans compte. Gratuit pour toujours.',
+    get: 'Installer l’extension', soon: 'Bientôt', more: 'En savoir plus', tagline: 'Sans suivi. Sans compte. Gratuit pour toujours.',
     h1: 'Oubliez un site. Gardez le reste.', lead: 'Unvisit efface les cookies, le cache, le stockage et l’historique du site où vous êtes, et ne touche à rien d’autre.',
     try: 'Essayez : c’est la vraie popup, sur un site fictif.',
     step: 'Étape', steps: [
