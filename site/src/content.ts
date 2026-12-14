@@ -1,7 +1,7 @@
 // Every string of the website. One page per topic, the language is picked in the browser.
 
 // Fill these in once the extension is published.
-export const STORE = { chrome: '#', firefox: '#' };
+export const STORE = { chrome: 'https://chromewebstore.google.com/detail/unvisit-clear-one-site%E2%80%99s/lfgolfkfpiggehoopcaohdjcacgndgcm', firefox: '#' };
 
 export const text = {
   en: {
